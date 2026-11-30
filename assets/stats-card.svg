@@ -18,12 +18,12 @@
 
   <rect width="1200" height="175" rx="14" fill="url(#sbg)" stroke="#1e3a5f" stroke-width="1"/>
   <text x="32" y="30" class="kicker">LIVE OPEN-SOURCE IMPACT · AUTO-SYNCED VIA GITHUB ACTIONS</text>
-  <text x="1168" y="30" text-anchor="end" class="meta">Updated 2026-11-23 UTC</text>
+  <text x="1168" y="30" text-anchor="end" class="meta">Updated 2026-11-30 UTC</text>
 
   <!-- 4 Metric Tiles -->
   <g transform="translate(32, 50)">
     <rect width="142" height="92" rx="10" fill="#08121e" stroke="#38bdf8" stroke-opacity="0.3"/>
-    <text x="18" y="44" class="val">56</text>
+    <text x="18" y="44" class="val">57</text>
     <text x="18" y="70" class="lbl">★ Total Stars</text>
   </g>
   <g transform="translate(190, 50)">

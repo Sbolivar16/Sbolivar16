@@ -1,104 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="100%" height="225" role="img" aria-label="Avengers Stark Biotech 5-Stage Computational Pipeline">
-  <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#020714"/>
-      <stop offset="50%" stop-color="#071730"/>
-      <stop offset="100%" stop-color="#040d1d"/>
-    </linearGradient>
-    <linearGradient id="lineArc" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00e5ff"/>
-      <stop offset="55%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#ef4444"/>
-    </linearGradient>
-    <filter id="pGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 154" width="100%" height="154" role="img" aria-label="In Silico Drug Discovery 5-Stage Pipeline">
+  <rect x="0.75" y="0.75" width="1198.5" height="152.5" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1.2"/>
 
-  <style>
-    .hdr { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #00e5ff; letter-spacing: 2px; }
-    .hdr-r { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #fbbf24; letter-spacing: 1.5px; }
-    .step-num { font: 800 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 1.3px; }
-    .step-title { font: 800 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8fafc; }
-    .step-sub { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #93c5fd; }
-    .step-repo { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-  </style>
+  <text x="28" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="11" fill="#8b949e" letter-spacing="1.6">END-TO-END IN SILICO WORKFLOW</text>
+  <line x1="28" y1="40" x2="1172" y2="40" stroke="#21262d" stroke-width="1"/>
 
-  <polygon points="16,1 1184,1 1199,16 1199,209 1184,224 16,224 1,209 1,16" fill="url(#pbg)" stroke="url(#lineArc)" stroke-width="1.5"/>
-
-  <text x="28" y="28" class="hdr">⚡ STARK BIOTECH INITIATIVE · 5-STAGE IN SILICO PIPELINE</text>
-  <text x="1172" y="28" text-anchor="end" class="hdr-r">J.A.R.V.I.S. ORCHESTRATED · 100% OPEN-SOURCE</text>
-  <line x1="28" y1="38" x2="1172" y2="38" stroke="#00e5ff" stroke-opacity="0.3" stroke-width="1"/>
-
-  <!-- Plasma Conduit Behind Stages -->
-  <line x1="140" y1="126" x2="1060" y2="126" stroke="url(#lineArc)" stroke-width="2.6" stroke-opacity="0.45"/>
-  <circle cy="126" r="4.5" fill="#e0faff" filter="url(#pGlow)">
-    <animate attributeName="cx" from="140" to="1060" dur="3.4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cy="126" r="4.5" fill="#fbbf24" filter="url(#pGlow)">
-    <animate attributeName="cx" from="140" to="1060" dur="3.4s" begin="1.7s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" begin="1.7s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Protocol 01 -->
-  <g transform="translate(28, 56)">
-    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#06162e" stroke="#00e5ff" stroke-width="1.4"/>
-    <rect x="0" y="10" width="3.5" height="32" fill="#00e5ff" filter="url(#pGlow)"/>
-    <text x="16" y="28" class="step-num" fill="#00e5ff">PROTOCOL 01 // TARGET</text>
-    <text x="16" y="54" class="step-title">Target &amp; PDB Prep</text>
-    <text x="16" y="76" class="step-sub">OpenTargets · UniProt</text>
-    <text x="16" y="93" class="step-sub">MolProbity · PROPKA3</text>
-    <rect x="14" y="108" width="184" height="22" rx="3" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.5"/>
-    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#e0faff">TargetScout-PDB</text>
+  <!-- Connectors -->
+  <g stroke="#30363d" stroke-width="1.4" fill="none">
+    <line x1="234" y1="94" x2="262" y2="94"/>
+    <line x1="468" y1="94" x2="496" y2="94"/>
+    <line x1="702" y1="94" x2="730" y2="94"/>
+    <line x1="936" y1="94" x2="964" y2="94"/>
   </g>
 
-  <!-- Protocol 02 -->
-  <g transform="translate(261, 56)">
-    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#1a1206" stroke="#fbbf24" stroke-width="1.4"/>
-    <rect x="0" y="10" width="3.5" height="32" fill="#fbbf24" filter="url(#pGlow)"/>
-    <text x="16" y="28" class="step-num" fill="#fbbf24">PROTOCOL 02 // QSAR</text>
-    <text x="16" y="54" class="step-title">AI Screening &amp; SAR</text>
-    <text x="16" y="76" class="step-sub">45 Cancer Lines · SHAP</text>
-    <text x="16" y="93" class="step-sub">ADMET · De Novo Design</text>
-    <rect x="14" y="108" width="184" height="22" rx="3" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.55"/>
-    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#fde68a">OncoScout · KhemSAR</text>
+  <!-- 01 -->
+  <g transform="translate(28, 54)">
+    <rect width="206" height="80" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="16" y="23" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="10" fill="#58a6ff">01 · TARGET &amp; PDB</text>
+    <text x="16" y="45" font-family="-apple-system, Inter, sans-serif" font-weight="600" font-size="14" fill="#f0f6fc">TargetScout-PDB</text>
+    <text x="16" y="65" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#8b949e">OpenTargets · PROPKA3</text>
   </g>
 
-  <!-- Protocol 03 -->
-  <g transform="translate(494, 56)">
-    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#1d090e" stroke="#ef4444" stroke-width="1.6"/>
-    <rect x="0" y="10" width="3.5" height="32" fill="#ef4444" filter="url(#pGlow)"/>
-    <text x="16" y="28" class="step-num" fill="#fca5a5">PROTOCOL 03 // DOCK</text>
-    <text x="16" y="54" class="step-title">Holographic 3D</text>
-    <text x="16" y="76" class="step-sub">Vina · GNINA · PandaDock</text>
-    <text x="16" y="93" class="step-sub">PPI · ROC/BEDROC · 3D</text>
-    <rect x="14" y="108" width="184" height="22" rx="3" fill="#ef4444" fill-opacity="0.18" stroke="#fbbf24" stroke-opacity="0.65"/>
-    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#fde68a">ProtNexus · BioDock3D</text>
+  <!-- 02 -->
+  <g transform="translate(262, 54)">
+    <rect width="206" height="80" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="16" y="23" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="10" fill="#58a6ff">02 · AI-QSAR &amp; SAR</text>
+    <text x="16" y="45" font-family="-apple-system, Inter, sans-serif" font-weight="600" font-size="14" fill="#f0f6fc">OncoScout · KhemSAR</text>
+    <text x="16" y="65" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#8b949e">45 Cell Lines · SHAP</text>
   </g>
 
-  <!-- Protocol 04 -->
-  <g transform="translate(727, 56)">
-    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#06192c" stroke="#38bdf8" stroke-width="1.4"/>
-    <rect x="0" y="10" width="3.5" height="32" fill="#38bdf8" filter="url(#pGlow)"/>
-    <text x="16" y="28" class="step-num" fill="#38bdf8">PROTOCOL 04 // MD</text>
-    <text x="16" y="54" class="step-title">GROMACS Dynamics</text>
-    <text x="16" y="76" class="step-sub">PDBFixer · ACPYPE</text>
-    <text x="16" y="93" class="step-sub">RMSD · RMSF · SLURM</text>
-    <rect x="14" y="108" width="184" height="22" rx="3" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.5"/>
-    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#bae6fd">MD-Prep · Gromacs</text>
+  <!-- 03 -->
+  <g transform="translate(496, 54)">
+    <rect width="206" height="80" rx="8" fill="#131922" stroke="#30363d"/>
+    <text x="16" y="23" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="10" fill="#58a6ff">03 · 3D DOCKING</text>
+    <text x="16" y="45" font-family="-apple-system, Inter, sans-serif" font-weight="600" font-size="14" fill="#f0f6fc">ProtNexus · Vina/GNINA</text>
+    <text x="16" y="65" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#8b949e">PPI · BioDock-Lab-3D</text>
   </g>
 
-  <!-- Protocol 05 -->
-  <g transform="translate(960, 56)">
-    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#071a24" stroke="#00e5ff" stroke-width="1.4"/>
-    <rect x="0" y="10" width="3.5" height="32" fill="#fbbf24" filter="url(#pGlow)"/>
-    <text x="16" y="28" class="step-num" fill="#fbbf24">PROTOCOL 05 // ENERGY</text>
-    <text x="16" y="54" class="step-title">MM/PBSA &amp; Reports</text>
-    <text x="16" y="76" class="step-sub">g_MMPBSA · UniGBSA</text>
-    <text x="16" y="93" class="step-sub">2D/3D Pose Reports</text>
-    <rect x="14" y="108" width="184" height="22" rx="3" fill="#00e5ff" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.5"/>
-    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#e0faff">BindView · MMPBSA</text>
+  <!-- 04 -->
+  <g transform="translate(730, 54)">
+    <rect width="206" height="80" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="16" y="23" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="10" fill="#58a6ff">04 · MD SETUP</text>
+    <text x="16" y="45" font-family="-apple-system, Inter, sans-serif" font-weight="600" font-size="14" fill="#f0f6fc">MD-Prep-Studio</text>
+    <text x="16" y="65" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#8b949e">GROMACS · SLURM</text>
+  </g>
+
+  <!-- 05 -->
+  <g transform="translate(964, 54)">
+    <rect width="208" height="80" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="16" y="23" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="10" fill="#58a6ff">05 · FREE ENERGY</text>
+    <text x="16" y="45" font-family="-apple-system, Inter, sans-serif" font-weight="600" font-size="14" fill="#f0f6fc">Gromacs · BindView</text>
+    <text x="16" y="65" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#8b949e">g_MMPBSA · 2D/3D Figs</text>
   </g>
 </svg>

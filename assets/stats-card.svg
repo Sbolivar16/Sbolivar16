@@ -1,117 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 365" width="100%" height="365" role="img" aria-label="J.A.R.V.I.S. Live Stark Diagnostics HUD for Sbolivar16">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="100%" height="176" role="img" aria-label="Open-Source Research Metrics for Sbolivar16">
   <defs>
-    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#020714"/>
-      <stop offset="50%" stop-color="#071730"/>
-      <stop offset="100%" stop-color="#040d1d"/>
-    </linearGradient>
-    <linearGradient id="tborder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00e5ff"/>
-      <stop offset="55%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#ef4444"/>
-    </linearGradient>
-    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00e5ff"/>
-      <stop offset="55%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#ef4444"/>
-    </linearGradient>
-    <linearGradient id="waveArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.02"/>
-    </linearGradient>
     <clipPath id="barClip">
-      <rect x="0" y="0" width="500" height="10" rx="5"/>
+      <rect x="0" y="0" width="430" height="7" rx="3.5"/>
     </clipPath>
-    <filter id="tglow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.4" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
   <style>
-    .kicker { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #00e5ff; letter-spacing: 1.8px; }
-    .kicker-g { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #fbbf24; letter-spacing: 1.5px; }
-    .val { font: 800 32px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8fafc; }
-    .lbl { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 1px; }
-    .ltxt { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #dbeafe; }
-    .meta { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #7dd3fc; }
+    .kicker { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #8b949e; letter-spacing: 1.6px; }
+    .val { font: 700 28px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #f0f6fc; }
+    .lbl { font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #8b949e; }
+    .ltxt { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #c9d1d9; }
+    .meta { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #6e7681; }
   </style>
 
-  <polygon points="18,1 1182,1 1199,18 1199,347 1182,364 18,364 1,347 1,18" fill="url(#tbg)" stroke="url(#tborder)" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="174.5" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1.2"/>
+  <text x="28" y="30" class="kicker">OPEN-SOURCE METRICS · AUTO-SYNCED</text>
+  <text x="1172" y="30" text-anchor="end" class="meta">Updated 2026-12-16</text>
+  <line x1="28" y1="42" x2="1172" y2="42" stroke="#21262d" stroke-width="1"/>
 
-  <circle cx="32" cy="24" r="4" fill="#00e5ff" filter="url(#tglow)">
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
-  </circle>
-  <text x="46" y="28" class="kicker">J.A.R.V.I.S. DIAGNOSTICS HUD · LIVE GITHUB &amp; ORCID TELEMETRY</text>
-  <text x="1170" y="28" text-anchor="end" class="meta">SYNCED :: 2026-12-16 11:13 UTC</text>
-  <line x1="26" y1="40" x2="1174" y2="40" stroke="#00e5ff" stroke-opacity="0.3" stroke-width="1"/>
-
-  <!-- Row 1: 5 Stark Metric Tiles -->
-  <g transform="translate(28, 54)">
-    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#06162d" stroke="#00e5ff" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="12" width="3.5" height="32" fill="#00e5ff" filter="url(#tglow)"/>
-    <text x="20" y="45" class="val">62</text>
-    <text x="20" y="71" class="lbl" fill="#00e5ff">★ TOTAL STARS</text>
+  <!-- 5 Minimalist Metric Tiles -->
+  <g transform="translate(28, 56)">
+    <rect width="124" height="92" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="18" y="45" class="val">62</text>
+    <text x="18" y="71" class="lbl">Stars</text>
   </g>
-  <g transform="translate(260, 54)">
-    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#1a1106" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="12" width="3.5" height="32" fill="#fbbf24" filter="url(#tglow)"/>
-    <text x="20" y="45" class="val">27</text>
-    <text x="20" y="71" class="lbl" fill="#fbbf24">⑂ TOTAL FORKS</text>
+  <g transform="translate(166, 56)">
+    <rect width="124" height="92" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="18" y="45" class="val">27</text>
+    <text x="18" y="71" class="lbl">Forks</text>
   </g>
-  <g transform="translate(492, 54)">
-    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#1b090e" stroke="#ef4444" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="12" width="3.5" height="32" fill="#ef4444" filter="url(#tglow)"/>
-    <text x="20" y="45" class="val">14</text>
-    <text x="20" y="71" class="lbl" fill="#fca5a5">◫ PROTOCOLS</text>
+  <g transform="translate(304, 56)">
+    <rect width="124" height="92" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="18" y="45" class="val">14</text>
+    <text x="18" y="71" class="lbl">Repositories</text>
   </g>
-  <g transform="translate(724, 54)">
-    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#061a2c" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="12" width="3.5" height="32" fill="#38bdf8" filter="url(#tglow)"/>
-    <text x="20" y="45" class="val">28</text>
-    <text x="20" y="71" class="lbl" fill="#7dd3fc">◉ AGENTS</text>
+  <g transform="translate(442, 56)">
+    <rect width="124" height="92" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="18" y="45" class="val">28</text>
+    <text x="18" y="71" class="lbl">Followers</text>
   </g>
-  <g transform="translate(956, 54)">
-    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#071929" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="0" y="12" width="3.5" height="32" fill="#00e5ff" filter="url(#tglow)"/>
-    <text x="20" y="45" class="val">5</text>
-    <text x="20" y="71" class="lbl" fill="#fde68a">◈ ORCID PAPERS</text>
+  <g transform="translate(580, 56)">
+    <rect width="124" height="92" rx="8" fill="#131922" stroke="#262c36"/>
+    <text x="18" y="45" class="val">5</text>
+    <text x="18" y="71" class="lbl">ORCID Papers</text>
   </g>
 
-  <!-- Row 2 Left: Arc Reactor Output Waveform -->
-  <g transform="translate(28, 162)">
-    <polygon points="10,0 538,0 548,10 548,170 538,180 10,180 0,170 0,10" fill="#040d1e" stroke="#00e5ff" stroke-opacity="0.38" stroke-width="1.1"/>
-    <text x="18" y="24" class="kicker">⚡ ARC REACTOR OUTPUT (90-DAY ACTIVITY WAVE)</text>
-    <text x="530" y="24" text-anchor="end" class="kicker-g">POWER :: 100%</text>
-
-    <g transform="translate(10, 40)">
-      <line x1="14" y1="22" x2="514" y2="22" stroke="#00e5ff" stroke-opacity="0.14" stroke-dasharray="4 4"/>
-      <line x1="14" y1="62" x2="514" y2="62" stroke="#fbbf24" stroke-opacity="0.14" stroke-dasharray="4 4"/>
-      <line x1="14" y1="102" x2="514" y2="102" stroke="#00e5ff" stroke-opacity="0.35"/>
-
-      <polygon points="14.0,102 14.0,99.6 59.5,99.6 104.9,99.6 150.4,99.6 195.8,99.6 241.3,99.6 286.7,99.6 332.2,99.6 377.6,18.0 423.1,92.4 468.5,80.4 514.0,61.2 514.0,102" fill="url(#waveArea)"/>
-      <polyline points="14.0,99.6 59.5,99.6 104.9,99.6 150.4,99.6 195.8,99.6 241.3,99.6 286.7,99.6 332.2,99.6 377.6,18.0 423.1,92.4 468.5,80.4 514.0,61.2" fill="none" stroke="url(#waveStroke)" stroke-width="2.6" stroke-linejoin="round" filter="url(#tglow)"/>
-      <circle cx="14.0" cy="99.6" r="3.0" fill="#fbbf24" stroke="#030816" stroke-width="1.2"></circle><circle cx="59.5" cy="99.6" r="3.0" fill="#00e5ff" stroke="#030816" stroke-width="1.2"></circle><circle cx="104.9" cy="99.6" r="3.0" fill="#fbbf24" stroke="#030816" stroke-width="1.2"></circle><circle cx="150.4" cy="99.6" r="3.0" fill="#00e5ff" stroke="#030816" stroke-width="1.2"></circle><circle cx="195.8" cy="99.6" r="3.0" fill="#fbbf24" stroke="#030816" stroke-width="1.2"></circle><circle cx="241.3" cy="99.6" r="3.0" fill="#00e5ff" stroke="#030816" stroke-width="1.2"></circle><circle cx="286.7" cy="99.6" r="3.0" fill="#fbbf24" stroke="#030816" stroke-width="1.2"></circle><circle cx="332.2" cy="99.6" r="3.0" fill="#00e5ff" stroke="#030816" stroke-width="1.2"></circle><circle cx="377.6" cy="18.0" r="3.0" fill="#fbbf24" stroke="#030816" stroke-width="1.2"></circle><circle cx="423.1" cy="92.4" r="3.0" fill="#00e5ff" stroke="#030816" stroke-width="1.2"></circle><circle cx="468.5" cy="80.4" r="3.0" fill="#fbbf24" stroke="#030816" stroke-width="1.2"></circle><circle cx="514.0" cy="61.2" r="4.6" fill="#e0faff" stroke="#030816" stroke-width="1.2"><animate attributeName="r" values="4.2;6.5;4.2" dur="1.8s" repeatCount="indefinite"/></circle>
-
-      <text x="14" y="122" class="meta">T-90d</text>
-      <text x="264" y="122" text-anchor="middle" class="meta">COMMIT &amp; PROTOCOL PULSE</text>
-      <text x="514" y="122" text-anchor="end" class="meta" fill="#fbbf24">ONLINE ●</text>
+  <!-- Language Distribution -->
+  <g transform="translate(740, 62)">
+    <text x="0" y="10" class="kicker">PRIMARY LANGUAGES</text>
+    <g transform="translate(0, 24)" clip-path="url(#barClip)">
+      <rect x="0" y="0" width="246" height="7" fill="#58a6ff"/><rect x="246" y="0" width="123" height="7" fill="#c9d1d9"/><rect x="369" y="0" width="61" height="7" fill="#8b949e"/>
     </g>
-  </g>
-
-  <!-- Row 2 Right: Scientific Code Distribution + S.H.I.E.L.D. Clearance Badges -->
-  <g transform="translate(596, 162)">
-    <polygon points="10,0 566,0 576,10 576,170 566,180 10,180 0,170 0,10" fill="#040d1e" stroke="#fbbf24" stroke-opacity="0.38" stroke-width="1.1"/>
-
-    <text x="18" y="24" class="kicker">🧬 SCIENTIFIC CODE DISTRIBUTION</text>
-    <g transform="translate(18, 34)" clip-path="url(#barClip)">
-      <rect x="0" y="0" width="286" height="10" fill="#fbbf24"/><rect x="286" y="0" width="143" height="10" fill="#00e5ff"/><rect x="429" y="0" width="71" height="10" fill="#ef4444"/>
-    </g>
-    <g transform="translate(18, 52)">
-      <g transform="translate(0, 0)"><rect x="0" y="2" width="8" height="8" rx="2" fill="#fbbf24"/><text x="15" y="10" class="ltxt">Jupyter Notebook · 57%</text></g><g transform="translate(255, 0)"><rect x="0" y="2" width="8" height="8" rx="2" fill="#00e5ff"/><text x="15" y="10" class="ltxt">Python · 29%</text></g><g transform="translate(0, 21)"><rect x="0" y="2" width="8" height="8" rx="2" fill="#ef4444"/><text x="15" y="10" class="ltxt">JavaScript · 14%</text></g>
-    </g>
-
-    <g transform="translate(32, 95)">
-      <g transform="translate(0, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#051024" stroke="#00e5ff" stroke-opacity="0.65" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-width="1.3"/><text x="40" y="28.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="11.5" fill="#00e5ff">L10</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.2" fill="#f8fafc" letter-spacing="0.5">STARS</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.2" fill="#93c5fd">62 ★</text></g><g transform="translate(86, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#051024" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-width="1.3"/><text x="40" y="28.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="11.5" fill="#fbbf24">M85</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.2" fill="#f8fafc" letter-spacing="0.5">PROTOCOLS</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.2" fill="#93c5fd">14 REPOS</text></g><g transform="translate(172, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#051024" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.3"/><text x="40" y="28.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="11.5" fill="#38bdf8">L9</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.2" fill="#f8fafc" letter-spacing="0.5">AGENTS</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.2" fill="#93c5fd">28 DEVS</text></g><g transform="translate(258, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#051024" stroke="#ef4444" stroke-opacity="0.65" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-width="1.3"/><text x="40" y="28.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="11.5" fill="#ef4444">L10</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.2" fill="#f8fafc" letter-spacing="0.5">ORCID</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.2" fill="#93c5fd">5 PAPERS</text></g><g transform="translate(344, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#051024" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-width="1.3"/><text x="40" y="28.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="11.5" fill="#fbbf24">S+</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.2" fill="#f8fafc" letter-spacing="0.5">AI-CADD</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.2" fill="#93c5fd">AUC 0.955</text></g><g transform="translate(430, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#051024" stroke="#00e5ff" stroke-opacity="0.65" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-width="1.3"/><text x="40" y="28.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="11.5" fill="#00e5ff">3D</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.2" fill="#f8fafc" letter-spacing="0.5">HOLO-LAB</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.2" fill="#93c5fd">WEBGL LIVE</text></g>
+    <g transform="translate(0, 48)">
+      <g transform="translate(0, 0)"><circle cx="4" cy="5" r="3.5" fill="#58a6ff"/><text x="14" y="9" class="ltxt">Jupyter Notebook · 57%</text></g><g transform="translate(220, 0)"><circle cx="4" cy="5" r="3.5" fill="#c9d1d9"/><text x="14" y="9" class="ltxt">Python · 29%</text></g><g transform="translate(0, 22)"><circle cx="4" cy="5" r="3.5" fill="#8b949e"/><text x="14" y="9" class="ltxt">JavaScript · 14%</text></g>
     </g>
   </g>
 </svg>

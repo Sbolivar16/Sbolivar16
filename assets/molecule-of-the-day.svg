@@ -1,76 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="100%" height="205" role="img" aria-label="S.H.I.E.L.D. Daily PDB Target and J.A.R.V.I.S. Bio-Intel Radar">
-  <defs>
-    <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#020714"/>
-      <stop offset="50%" stop-color="#071730"/>
-      <stop offset="100%" stop-color="#051024"/>
-    </linearGradient>
-    <linearGradient id="mbdr" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00e5ff"/>
-      <stop offset="55%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#ef4444"/>
-    </linearGradient>
-    <filter id="mglow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="2.4" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <style>
-    .tag { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 1.7px; }
-    .title { font: 800 16.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8fafc; }
-    .sub { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #dbeafe; }
-    .mono { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #93c5fd; }
-    .pdb-big { font: 800 26px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #e0faff; letter-spacing: 2px; }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="100%" height="132" role="img" aria-label="Daily RCSB PDB Structure Spotlight">
+  <rect x="0.75" y="0.75" width="1198.5" height="130.5" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1.2"/>
 
-  <polygon points="16,1 1184,1 1199,16 1199,189 1184,204 16,204 1,189 1,16" fill="url(#mbg)" stroke="url(#mbdr)" stroke-width="1.4"/>
+  <!-- Left: Daily PDB Structure -->
+  <g transform="translate(28, 22)">
+    <rect x="0" y="0" width="96" height="88" rx="8" fill="#131922" stroke="#30363d"/>
+    <text x="48" y="26" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#8b949e">RCSB PDB</text>
+    <text x="48" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700" fill="#58a6ff">6LU7</text>
+    <text x="48" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c9d1d9">2.16 Å</text>
 
-  <!-- Left Panel: Daily RCSB PDB Target Scanner -->
-  <g transform="translate(24, 20)">
-    <polygon points="10,0 562,0 572,10 572,155 562,165 10,165 0,155 0,10" fill="#051226" stroke="#00e5ff" stroke-opacity="0.5" stroke-width="1.2"/>
-    <text x="18" y="24" class="tag" fill="#00e5ff">🧬 S.H.I.E.L.D. BIO-INTEL // PDB TARGET OF THE DAY</text>
-
-    <g transform="translate(18, 42)">
-      <polygon points="12,0 102,0 114,12 114,88 102,100 12,100 0,88 0,12" fill="#041930" stroke="#00e5ff" stroke-width="1.5" filter="url(#mglow)"/>
-      <text x="57" y="38" text-anchor="middle" class="tag" fill="#fbbf24">RCSB PDB</text>
-      <text x="57" y="70" text-anchor="middle" class="pdb-big">6LU7</text>
-      <text x="57" y="90" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#fbbf24" font-weight="700">2.16 Å</text>
-    </g>
-
-    <g transform="translate(150, 44)">
-      <text x="0" y="14" class="tag" fill="#fbbf24">ANTIVIRAL · CYSTEINE PROTEASE</text>
-      <text x="0" y="38" class="title">SARS-CoV-2 Main Protease (Mpro / 3CLpro)</text>
-      <text x="0" y="61" class="mono">LIGAND: <tspan fill="#00e5ff">N3 Peptidomimetic Inhibitor</tspan></text>
-      <text x="0" y="84" class="sub">Classic covalent &amp; non-covalent virtual screening benchmark.</text>
-      <rect x="0" y="96" width="178" height="19" rx="3" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.45"/>
-      <text x="89" y="109" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#e0faff">RCSB.ORG/STRUCTURE/6LU7</text>
+    <g transform="translate(116, 10)">
+      <text x="0" y="8" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600" fill="#8b949e" letter-spacing="1.4">DAILY STRUCTURE SPOTLIGHT · ANTIVIRAL · CYSTEINE PROTEASE</text>
+      <text x="0" y="34" font-family="-apple-system, Inter, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">SARS-CoV-2 Main Protease (Mpro / 3CLpro)</text>
+      <text x="0" y="58" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#8b949e">Ligand: <tspan fill="#c9d1d9">N3 Peptidomimetic Inhibitor</tspan></text>
     </g>
   </g>
 
-  <!-- Right Panel: J.A.R.V.I.S. Live Radar & Curiosity Intel -->
-  <g transform="translate(614, 20)">
-    <polygon points="10,0 552,0 562,10 562,155 552,165 10,165 0,155 0,10" fill="#091124" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.2"/>
-    <circle cx="24" cy="20" r="4" fill="#ef4444" filter="url(#mglow)">
-      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
-    </circle>
-    <text x="36" y="24" class="tag" fill="#fbbf24">🛰️ J.A.R.V.I.S. LIVE RADAR &amp; DAILY CHEMINFORMATICS INTEL</text>
+  <line x1="740" y1="22" x2="740" y2="110" stroke="#21262d" stroke-width="1"/>
 
-    <g transform="translate(18, 40)">
-      <rect x="0" y="0" width="256" height="44" rx="5" fill="#06162d" stroke="#00e5ff" stroke-opacity="0.5"/>
-      <text x="12" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#00e5ff">LATEST DEPLOYED PROTOCOL</text>
-      <text x="12" y="34" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="800" fill="#f8fafc">ProtNexus-AI <tspan fill="#7dd3fc" font-size="10">(2026-12-16)</tspan></text>
-    </g>
-    <g transform="translate(288, 40)">
-      <rect x="0" y="0" width="256" height="44" rx="5" fill="#1a1106" stroke="#fbbf24" stroke-opacity="0.55"/>
-      <text x="12" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#fbbf24">FLAGSHIP MARK PROTOCOL</text>
-      <text x="12" y="34" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="800" fill="#f8fafc">MolecularDocking <tspan fill="#fbbf24">★ 32</tspan></text>
-    </g>
+  <!-- Right: Latest & Flagship -->
+  <g transform="translate(768, 26)">
+    <text x="0" y="10" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600" fill="#8b949e" letter-spacing="1.4">RECENTLY UPDATED</text>
+    <text x="0" y="32" font-family="-apple-system, Inter, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc">Sbolivar16.github.io <tspan font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#8b949e">· 2026-12-16</tspan></text>
 
-    <g transform="translate(18, 96)">
-      <rect x="0" y="0" width="526" height="54" rx="5" fill="#040b1a" stroke="#ef4444" stroke-opacity="0.45"/>
-      <text x="14" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#fca5a5">⚡ DID YOU KNOW? // BRIEFING #41</text>
-      <text x="14" y="33" class="sub" font-size="11.5">Water molecules inside binding pockets can flip ligand entropy</text>
-      <text x="14" y="47" class="sub" font-size="11.5">&amp; enthalpy — never ignore H2O.</text>
-    </g>
+    <text x="0" y="62" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600" fill="#8b949e" letter-spacing="1.4">MOST STARRED</text>
+    <text x="0" y="84" font-family="-apple-system, Inter, sans-serif" font-size="15" font-weight="600" fill="#f0f6fc">MolecularDocking <tspan font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#58a6ff">· ★ 32</tspan></text>
   </g>
 </svg>

@@ -1,33 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 162" width="100%" height="162" role="img" aria-label="ProtNexus-AI Stark Protocol Card">
-  <defs>
-    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#030816"/>
-      <stop offset="100%" stop-color="#06162d"/>
-    </linearGradient>
-    <filter id="cg" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.2" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 150" width="100%" height="150" role="img" aria-label="ProtNexus-AI">
+  <rect x="0.75" y="0.75" width="583.5" height="148.5" rx="10" fill="#0d1117" stroke="#262c36" stroke-width="1.2"/>
 
-  <polygon points="14,1 571,1 584,14 584,148 571,161 14,161 1,148 1,14" fill="url(#cbg)" stroke="#00e5ff" stroke-opacity="0.75" stroke-width="1.4"/>
-  <rect x="1" y="20" width="4.5" height="50" fill="#ef4444" filter="url(#cg)"/>
+  <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="10.5" fill="#58a6ff" letter-spacing="0.8">PPI &amp; 3D Docking Studio</text>
+  <text x="562" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="500" font-size="11.5" fill="#8b949e">★ 0   ⑂ 0</text>
 
-  <polygon points="20,16 206,16 214,24 214,36 20,36" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.58" stroke-width="1"/>
-  <text x="30" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="10" fill="#00e5ff" letter-spacing="1.1">MARK-I // PPI &amp; 3D AI</text>
+  <text x="22" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-weight="700" font-size="19.5" fill="#f0f6fc">ProtNexus-AI</text>
 
-  <text x="562" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="11.5" fill="#fbbf24">★ 0   <tspan fill="#bae6fd">⑂ 0</tspan></text>
+  <text x="22" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-weight="400" font-size="12.5" fill="#8b949e">Cytoscape-style Protein-Protein Interaction (PIP/PPI) &amp; 3D</text>
+  <text x="22" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-weight="400" font-size="12.5" fill="#8b949e">Structural Docking Studio with a Real-Time AI Tutor (macOS,…</text>
 
-  <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="21" fill="#f8fafc">ProtNexus-AI</text>
-
-  <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12.5" fill="#bae6fd">Cytoscape-style Protein-Protein Interaction (PIP/PPI) &amp; 3D</text>
-  <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12.5" fill="#bae6fd">Structural Docking Studio with a Real-Time AI Tutor (macOS,…</text>
-
-  <line x1="20" y1="122" x2="565" y2="122" stroke="#00e5ff" stroke-opacity="0.25" stroke-width="1"/>
-  <circle cx="27" cy="141" r="4.5" fill="#00e5ff"/>
-  <text x="39" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="11" fill="#e0faff">Python</text>
-  <text x="210" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="10.5" fill="#7dd3fc">SYNC :: 2026-12</text>
-
-  <polygon points="424,129 557,129 565,137 565,151 424,151" fill="#ef4444" fill-opacity="0.18" stroke="#00e5ff" stroke-opacity="0.8" stroke-width="1"/>
-  <text x="494" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="800" font-size="10.2" fill="#00e5ff" letter-spacing="0.8">DEPLOY PROTOCOL ▸</text>
+  <line x1="22" y1="115" x2="563" y2="115" stroke="#21262d" stroke-width="1"/>
+  <circle cx="28" cy="133" r="4" fill="#58a6ff"/>
+  <text x="39" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="500" font-size="11" fill="#c9d1d9">Python</text>
+  <text x="200" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6e7681">2026-12</text>
+  <text x="562" y="137" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="11" fill="#c9d1d9">Open →</text>
 </svg>

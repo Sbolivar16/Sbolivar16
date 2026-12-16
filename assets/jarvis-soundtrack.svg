@@ -29,9 +29,9 @@
 
   <!-- Track Metadata -->
   <g transform="translate(88, 22)">
-    <text x="0" y="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="10.5" fill="#fbbf24" letter-spacing="1.6">🔊 J.A.R.V.I.S. SOUNDTRACK MODULE // CLICK TO ACTIVATE AUDIO</text>
-    <text x="0" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="18" fill="#f8fafc">The Avengers Theme (Suite) — Alan Silvestri</text>
-    <text x="0" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="10.5" fill="#7dd3fc">ACOUSTIC UPLINK :: PLAY IN BACKGROUND WHILE EXPLORING MY REPOSITORIES</text>
+    <text x="0" y="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="10.5" fill="#fbbf24" letter-spacing="1.6">🔊 INTERACTIVE 3D STARK HQ // BUILT-IN J.A.R.V.I.S. HEROIC AUDIO</text>
+    <text x="0" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="18" fill="#f8fafc">Launch sbolivar16.github.io — Live 3D Chamber &amp; Soundtrack</text>
+    <text x="0" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="10.5" fill="#7dd3fc">REAL WEB AUDIO SYNTH + 3DMOL HOLOGRAM + ⌘K ARSENAL · NO EXTERNAL ADS</text>
   </g>
 
   <!-- 24-Bar Animated Holographic Equalizer -->
@@ -42,6 +42,6 @@
   <!-- Right Play CTA Button -->
   <g transform="translate(992, 23)">
     <polygon points="8,0 176,0 184,8 184,30 176,38 8,38 0,30 0,8" fill="#ef4444" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.4" filter="url(#auGlow)"/>
-    <text x="92" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="800" font-size="12" fill="#fbbf24" letter-spacing="1.1">▶ PLAY THEME ▸</text>
+    <text x="92" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="800" font-size="11.5" fill="#fbbf24" letter-spacing="1.0">▶ LAUNCH 3D HQ ▸</text>
   </g>
 </svg>

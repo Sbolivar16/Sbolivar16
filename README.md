@@ -11,9 +11,9 @@
 
 <br/>
 
-<!-- Animated J.A.R.V.I.S. Soundtrack Module (Click to Play The Avengers Theme) -->
-<a href="https://www.youtube.com/watch?v=FOabQZHT4qY" target="_blank">
-  <img src="./assets/jarvis-soundtrack.svg" alt="J.A.R.V.I.S. Audio Module — Click to Play The Avengers Theme" width="100%"/>
+<!-- Animated J.A.R.V.I.S. 3D HQ & In-Page Heroic Audio Portal -->
+<a href="https://sbolivar16.github.io/?audio=1" target="_blank">
+  <img src="./assets/jarvis-soundtrack.svg" alt="Launch Interactive 3D Stark HQ with Built-In J.A.R.V.I.S. Heroic Audio" width="100%"/>
 </a>
 
 <br/><br/>

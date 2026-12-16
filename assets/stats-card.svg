@@ -1,55 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="100%" height="175" role="img" aria-label="Live GitHub Research Metrics for Sbolivar16">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 365" width="100%" height="365" role="img" aria-label="Live Bio-Cyberpunk Telemetry HUD for Sbolivar16">
   <defs>
-    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1522"/>
-      <stop offset="100%" stop-color="#0f2438"/>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060712"/>
+      <stop offset="50%" stop-color="#0f0724"/>
+      <stop offset="100%" stop-color="#071224"/>
+    </linearGradient>
+    <linearGradient id="tborder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff007f"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="55%" stop-color="#ff007f"/>
+      <stop offset="100%" stop-color="#00ff9f"/>
+    </linearGradient>
+    <linearGradient id="waveArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff007f" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#00f5ff" stop-opacity="0.02"/>
     </linearGradient>
     <clipPath id="barClip">
-      <rect x="0" y="0" width="460" height="10" rx="5"/>
+      <rect x="0" y="0" width="500" height="10" rx="5"/>
     </clipPath>
+    <filter id="tglow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
   <style>
-    .kicker { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #2dd4bf; letter-spacing: 1.6px; }
-    .val { font: 800 30px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8fafc; }
-    .lbl { font: 500 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94a3b8; }
-    .ltxt { font: 500 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #cbd5e1; }
-    .meta { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #64748b; }
+    .kicker { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #00f5ff; letter-spacing: 1.8px; }
+    .kicker-m { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #ff007f; letter-spacing: 1.5px; }
+    .val { font: 800 32px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8fafc; }
+    .lbl { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94a3c8; letter-spacing: 1px; }
+    .ltxt { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #cbd5f5; }
+    .meta { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #7c89ad; }
   </style>
 
-  <rect width="1200" height="175" rx="14" fill="url(#sbg)" stroke="#1e3a5f" stroke-width="1"/>
-  <text x="32" y="30" class="kicker">LIVE OPEN-SOURCE IMPACT · AUTO-SYNCED VIA GITHUB ACTIONS</text>
-  <text x="1168" y="30" text-anchor="end" class="meta">Updated 2026-12-14 UTC</text>
+  <!-- Outer Frame -->
+  <polygon points="18,1 1182,1 1199,18 1199,347 1182,364 18,364 1,347 1,18" fill="url(#tbg)" stroke="url(#tborder)" stroke-width="1.5"/>
 
-  <!-- 4 Metric Tiles -->
-  <g transform="translate(32, 50)">
-    <rect width="142" height="92" rx="10" fill="#08121e" stroke="#38bdf8" stroke-opacity="0.3"/>
-    <text x="18" y="44" class="val">60</text>
-    <text x="18" y="70" class="lbl">★ Total Stars</text>
+  <!-- Top Header -->
+  <circle cx="32" cy="24" r="4" fill="#00ff9f" filter="url(#tglow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="28" class="kicker">NEURAL TELEMETRY HUD · LIVE GITHUB &amp; ORCID IMPACT</text>
+  <text x="1170" y="28" text-anchor="end" class="meta">SYNCED :: 2026-12-16 02:07 UTC</text>
+  <line x1="26" y1="40" x2="1174" y2="40" stroke="#9d4edd" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Row 1: 5 Cyberpunk Metric Tiles -->
+  <g transform="translate(28, 54)">
+    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#091324" stroke="#00f5ff" stroke-opacity="0.65" stroke-width="1.2"/>
+    <rect x="0" y="12" width="3.5" height="32" fill="#00f5ff" filter="url(#tglow)"/>
+    <text x="20" y="45" class="val">62</text>
+    <text x="20" y="71" class="lbl" fill="#00f5ff">★ TOTAL STARS</text>
   </g>
-  <g transform="translate(190, 50)">
-    <rect width="142" height="92" rx="10" fill="#08121e" stroke="#2dd4bf" stroke-opacity="0.3"/>
-    <text x="18" y="44" class="val">25</text>
-    <text x="18" y="70" class="lbl">⑂ Total Forks</text>
+  <g transform="translate(260, 54)">
+    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#1a0920" stroke="#ff007f" stroke-opacity="0.65" stroke-width="1.2"/>
+    <rect x="0" y="12" width="3.5" height="32" fill="#ff007f" filter="url(#tglow)"/>
+    <text x="20" y="45" class="val">26</text>
+    <text x="20" y="71" class="lbl" fill="#ff4da6">⑂ TOTAL FORKS</text>
   </g>
-  <g transform="translate(348, 50)">
-    <rect width="142" height="92" rx="10" fill="#08121e" stroke="#818cf8" stroke-opacity="0.3"/>
-    <text x="18" y="44" class="val">11</text>
-    <text x="18" y="70" class="lbl">◫ Scientific Repos</text>
+  <g transform="translate(492, 54)">
+    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#130a26" stroke="#9d4edd" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="0" y="12" width="3.5" height="32" fill="#9d4edd" filter="url(#tglow)"/>
+    <text x="20" y="45" class="val">14</text>
+    <text x="20" y="71" class="lbl" fill="#c77dff">◫ SCIENCE MODULES</text>
   </g>
-  <g transform="translate(506, 50)">
-    <rect width="142" height="92" rx="10" fill="#08121e" stroke="#38bdf8" stroke-opacity="0.3"/>
-    <text x="18" y="44" class="val">27</text>
-    <text x="18" y="70" class="lbl">◉ Followers</text>
+  <g transform="translate(724, 54)">
+    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#181508" stroke="#facc15" stroke-opacity="0.65" stroke-width="1.2"/>
+    <rect x="0" y="12" width="3.5" height="32" fill="#facc15" filter="url(#tglow)"/>
+    <text x="20" y="45" class="val">28</text>
+    <text x="20" y="71" class="lbl" fill="#fde047">◉ FOLLOWERS</text>
+  </g>
+  <g transform="translate(956, 54)">
+    <polygon points="10,0 206,0 216,10 216,80 206,90 10,90 0,80 0,10" fill="#071d1a" stroke="#00ff9f" stroke-opacity="0.65" stroke-width="1.2"/>
+    <rect x="0" y="12" width="3.5" height="32" fill="#00ff9f" filter="url(#tglow)"/>
+    <text x="20" y="45" class="val">5</text>
+    <text x="20" y="71" class="lbl" fill="#00ff9f">◈ ORCID PAPERS</text>
   </g>
 
-  <!-- Language Distribution -->
-  <g transform="translate(684, 52)">
-    <text x="0" y="14" class="kicker">PRIMARY SCIENTIFIC STACK</text>
-    <g transform="translate(0, 28)" clip-path="url(#barClip)">
-      <rect x="0" y="0" width="293" height="10" fill="#f97316"/><rect x="293" y="0" width="84" height="10" fill="#facc15"/><rect x="377" y="0" width="83" height="10" fill="#38bdf8"/>
+  <!-- Row 2 Left: Live Activity Waveform Spectrum -->
+  <g transform="translate(28, 162)">
+    <polygon points="10,0 538,0 548,10 548,170 538,180 10,180 0,170 0,10" fill="#080c19" stroke="#00f5ff" stroke-opacity="0.35" stroke-width="1.1"/>
+    <text x="18" y="24" class="kicker">⚡ NEURAL ACTIVITY SPECTRUM (90-DAY PULSE)</text>
+    <text x="530" y="24" text-anchor="end" class="kicker-m">SIGNAL :: ACTIVE</text>
+
+    <!-- Waveform Plot Area -->
+    <g transform="translate(10, 40)">
+      <line x1="14" y1="22" x2="514" y2="22" stroke="#9d4edd" stroke-opacity="0.16" stroke-dasharray="4 4"/>
+      <line x1="14" y1="62" x2="514" y2="62" stroke="#9d4edd" stroke-opacity="0.16" stroke-dasharray="4 4"/>
+      <line x1="14" y1="102" x2="514" y2="102" stroke="#00f5ff" stroke-opacity="0.35"/>
+
+      <polygon points="14.0,102 14.0,99.8 59.5,99.8 104.9,99.8 150.4,99.8 195.8,99.8 241.3,99.8 286.7,99.8 332.2,99.8 377.6,18.0 423.1,93.2 468.5,82.1 514.0,64.4 514.0,102" fill="url(#waveArea)"/>
+      <polyline points="14.0,99.8 59.5,99.8 104.9,99.8 150.4,99.8 195.8,99.8 241.3,99.8 286.7,99.8 332.2,99.8 377.6,18.0 423.1,93.2 468.5,82.1 514.0,64.4" fill="none" stroke="url(#waveStroke)" stroke-width="2.6" stroke-linejoin="round" filter="url(#tglow)"/>
+      <circle cx="14.0" cy="99.8" r="3.0" fill="#ff007f" stroke="#060711" stroke-width="1.2"></circle><circle cx="59.5" cy="99.8" r="3.0" fill="#00f5ff" stroke="#060711" stroke-width="1.2"></circle><circle cx="104.9" cy="99.8" r="3.0" fill="#ff007f" stroke="#060711" stroke-width="1.2"></circle><circle cx="150.4" cy="99.8" r="3.0" fill="#00f5ff" stroke="#060711" stroke-width="1.2"></circle><circle cx="195.8" cy="99.8" r="3.0" fill="#ff007f" stroke="#060711" stroke-width="1.2"></circle><circle cx="241.3" cy="99.8" r="3.0" fill="#00f5ff" stroke="#060711" stroke-width="1.2"></circle><circle cx="286.7" cy="99.8" r="3.0" fill="#ff007f" stroke="#060711" stroke-width="1.2"></circle><circle cx="332.2" cy="99.8" r="3.0" fill="#00f5ff" stroke="#060711" stroke-width="1.2"></circle><circle cx="377.6" cy="18.0" r="3.0" fill="#ff007f" stroke="#060711" stroke-width="1.2"></circle><circle cx="423.1" cy="93.2" r="3.0" fill="#00f5ff" stroke="#060711" stroke-width="1.2"></circle><circle cx="468.5" cy="82.1" r="3.0" fill="#ff007f" stroke="#060711" stroke-width="1.2"></circle><circle cx="514.0" cy="64.4" r="4.6" fill="#00ff9f" stroke="#060711" stroke-width="1.2"><animate attributeName="r" values="4.2;6.5;4.2" dur="1.8s" repeatCount="indefinite"/></circle>
+
+      <text x="14" y="122" class="meta">T-90d</text>
+      <text x="264" y="122" text-anchor="middle" class="meta">COMMIT &amp; REPO PULSE</text>
+      <text x="514" y="122" text-anchor="end" class="meta" fill="#00ff9f">NOW ●</text>
     </g>
-    <g transform="translate(0, 52)">
-      <g transform="translate(0, 0)"><circle cx="5" cy="6" r="4.5" fill="#f97316"/><text x="16" y="10" class="ltxt">Jupyter Notebook (64%)</text></g><g transform="translate(235, 0)"><circle cx="5" cy="6" r="4.5" fill="#facc15"/><text x="16" y="10" class="ltxt">JavaScript (18%)</text></g><g transform="translate(0, 22)"><circle cx="5" cy="6" r="4.5" fill="#38bdf8"/><text x="16" y="10" class="ltxt">Python (18%)</text></g>
+  </g>
+
+  <!-- Row 2 Right: Language Stack + Cyberpunk Achievements -->
+  <g transform="translate(596, 162)">
+    <polygon points="10,0 566,0 576,10 576,170 566,180 10,180 0,170 0,10" fill="#080c19" stroke="#ff007f" stroke-opacity="0.35" stroke-width="1.1"/>
+
+    <!-- Top Half: Language Stack -->
+    <text x="18" y="24" class="kicker">🧬 SCIENTIFIC CODE DISTRIBUTION</text>
+    <g transform="translate(18, 34)" clip-path="url(#barClip)">
+      <rect x="0" y="0" width="286" height="10" fill="#ff007f"/><rect x="286" y="0" width="143" height="10" fill="#00f5ff"/><rect x="429" y="0" width="71" height="10" fill="#facc15"/>
+    </g>
+    <g transform="translate(18, 52)">
+      <g transform="translate(0, 0)"><rect x="0" y="2" width="8" height="8" rx="2" fill="#ff007f"/><text x="15" y="10" class="ltxt">Jupyter Notebook · 57%</text></g><g transform="translate(255, 0)"><rect x="0" y="2" width="8" height="8" rx="2" fill="#00f5ff"/><text x="15" y="10" class="ltxt">Python · 29%</text></g><g transform="translate(0, 21)"><rect x="0" y="2" width="8" height="8" rx="2" fill="#facc15"/><text x="15" y="10" class="ltxt">JavaScript · 14%</text></g>
+    </g>
+
+    <!-- Bottom Half: 6 Cyberpunk Rank Medals -->
+    <g transform="translate(32, 95)">
+      <g transform="translate(0, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#090d1c" stroke="#00f5ff" stroke-opacity="0.6" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#00f5ff" fill-opacity="0.14" stroke="#00f5ff" stroke-width="1.3"/><text x="40" y="29" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="13" fill="#00f5ff">S+</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.5" fill="#f8fafc" letter-spacing="0.6">STARS</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.5" fill="#94a3c8">62 ★</text></g><g transform="translate(86, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#090d1c" stroke="#ff007f" stroke-opacity="0.6" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#ff007f" fill-opacity="0.14" stroke="#ff007f" stroke-width="1.3"/><text x="40" y="29" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="13" fill="#ff007f">S</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.5" fill="#f8fafc" letter-spacing="0.6">MODULES</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.5" fill="#94a3c8">14 REPOS</text></g><g transform="translate(172, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#090d1c" stroke="#facc15" stroke-opacity="0.6" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#facc15" fill-opacity="0.14" stroke="#facc15" stroke-width="1.3"/><text x="40" y="29" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="13" fill="#facc15">S</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.5" fill="#f8fafc" letter-spacing="0.6">NETWORK</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.5" fill="#94a3c8">28 DEVS</text></g><g transform="translate(258, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#090d1c" stroke="#00ff9f" stroke-opacity="0.6" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#00ff9f" fill-opacity="0.14" stroke="#00ff9f" stroke-width="1.3"/><text x="40" y="29" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="13" fill="#00ff9f">S+</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.5" fill="#f8fafc" letter-spacing="0.6">ORCID</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.5" fill="#94a3c8">5 PAPERS</text></g><g transform="translate(344, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#090d1c" stroke="#c77dff" stroke-opacity="0.6" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#c77dff" fill-opacity="0.14" stroke="#c77dff" stroke-width="1.3"/><text x="40" y="29" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="13" fill="#c77dff">S+</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.5" fill="#f8fafc" letter-spacing="0.6">AI-CADD</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.5" fill="#94a3c8">AUC 0.955</text></g><g transform="translate(430, 0)"><polygon points="6,0 74,0 80,6 80,68 74,74 6,74 0,68 0,6" fill="#090d1c" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.1"/><circle cx="40" cy="24" r="14" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.3"/><text x="40" y="29" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="13" fill="#38bdf8">S</text><text x="40" y="52" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="700" font-size="8.5" fill="#f8fafc" letter-spacing="0.6">3D WEBGL</text><text x="40" y="65" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="600" font-size="8.5" fill="#94a3c8">LIVE LAB</text></g>
     </g>
   </g>
 </svg>

@@ -1,107 +1,252 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Santiago Bolívar Ávila, Ph.D. — Computational Chemistry &amp; In Silico Drug Discovery">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Santiago Bolívar Ávila, Ph.D. — Bio-Cyberpunk Computational Chemistry HUD">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07111a"/>
-      <stop offset="50%" stop-color="#0d2233"/>
-      <stop offset="100%" stop-color="#0a2e36"/>
+    <!-- Deep Cyberpunk Void Background -->
+    <linearGradient id="cyberBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060f"/>
+      <stop offset="48%" stop-color="#0d0622"/>
+      <stop offset="100%" stop-color="#071224"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#2dd4bf"/>
-      <stop offset="100%" stop-color="#818cf8"/>
+
+    <!-- Neon Gradients -->
+    <linearGradient id="neonCyanMag" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff007f"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+
+    <linearGradient id="neonMagCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff007f"/>
+      <stop offset="100%" stop-color="#00f5ff"/>
+    </linearGradient>
+
+    <linearGradient id="gridFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9d4edd" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#9d4edd" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff007f" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#9d4edd" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#05060f" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+
+    <radialGradient id="leftGlow" cx="15%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#ff007f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05060f" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- Scanline Pattern -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#00f5ff" stroke-opacity="0.04" stroke-width="1"/>
     </pattern>
+
+    <!-- Neon Glow Filter -->
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frameClip">
+      <polygon points="22,0 1178,0 1200,22 1200,298 1178,320 22,320 0,298 0,22"/>
+    </clipPath>
   </defs>
 
   <style>
-    .title { font: 700 44px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: -0.5px; }
-    .subtitle { font: 500 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.4px; }
-    .pill-text { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #e2e8f0; letter-spacing: 0.8px; }
-    .kicker { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #2dd4bf; letter-spacing: 2px; }
-    .mol-float { animation: floatSlow 7s ease-in-out infinite; transform-origin: center; }
-    .mol-float-2 { animation: floatSlow 9s ease-in-out infinite reverse; transform-origin: center; }
-    .pulse-node { animation: pulseNode 3.2s ease-in-out infinite; }
-    .pulse-node-delay { animation: pulseNode 3.2s ease-in-out 1.4s infinite; }
-    .dash-flow { stroke-dasharray: 8 6; animation: dashMove 18s linear infinite; }
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-7px); }
-    }
-    @keyframes pulseNode {
-      0%, 100% { opacity: 0.55; r: 4.5; }
-      50% { opacity: 1; r: 6.5; }
-    }
-    @keyframes dashMove {
-      to { stroke-dashoffset: -280; }
-    }
+    .hud-tag { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #00f5ff; letter-spacing: 2px; }
+    .hud-sub { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #ff007f; letter-spacing: 1.8px; }
+    .hud-dim { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8b94b8; letter-spacing: 1.2px; }
+    .name-main { font: 800 41px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8fafc; letter-spacing: 0.6px; }
+    .name-glitch-c { font: 800 41px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #00f5ff; opacity: 0.28; letter-spacing: 0.6px; }
+    .name-glitch-m { font: 800 41px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #ff007f; opacity: 0.25; letter-spacing: 0.6px; }
+    .role-txt { font: 600 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #cbd5f5; letter-spacing: 0.8px; }
+    .chip-txt { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 1px; }
+    .mol-lbl { font: 700 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #00f5ff; letter-spacing: 1.2px; }
+    .mol-val { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #facc15; letter-spacing: 0.8px; }
   </style>
 
-  <!-- Background -->
-  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
-  <circle cx="960" cy="145" r="210" fill="url(#glow1)"/>
-  <circle cx="200" cy="70" r="180" fill="url(#glow2)"/>
+  <g clip-path="url(#frameClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="320" fill="url(#cyberBg)"/>
+    <rect width="1200" height="320" fill="url(#leftGlow)"/>
 
-  <!-- Top accent line -->
-  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentGrad)"/>
+    <!-- Synthwave Perspective Cyber-Grid (Lower Horizon) -->
+    <g opacity="0.55" stroke="url(#gridFade)" stroke-width="1">
+      <line x1="0" y1="230" x2="1200" y2="230" stroke="#9d4edd" stroke-opacity="0.22"/>
+      <line x1="0" y1="252" x2="1200" y2="252" stroke="#9d4edd" stroke-opacity="0.26"/>
+      <line x1="0" y1="278" x2="1200" y2="278" stroke="#ff007f" stroke-opacity="0.28"/>
+      <line x1="0" y1="308" x2="1200" y2="308" stroke="#ff007f" stroke-opacity="0.35"/>
+      <!-- Perspective lines -->
+      <line x1="600" y1="205" x2="-120" y2="320"/>
+      <line x1="600" y1="205" x2="80" y2="320"/>
+      <line x1="600" y1="205" x2="260" y2="320"/>
+      <line x1="600" y1="205" x2="430" y2="320"/>
+      <line x1="600" y1="205" x2="600" y2="320"/>
+      <line x1="600" y1="205" x2="770" y2="320"/>
+      <line x1="600" y1="205" x2="940" y2="320"/>
+      <line x1="600" y1="205" x2="1120" y2="320"/>
+      <line x1="600" y1="205" x2="1320" y2="320"/>
+    </g>
 
-  <!-- Decorative Molecular Structure Right -->
-  <g class="mol-float" transform="translate(860, 48)" opacity="0.9">
-    <!-- Fused Aromatic Rings (Indole/Quinolone motif) -->
-    <polygon points="90,35 135,61 135,113 90,139 45,113 45,61" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.65"/>
-    <polygon points="135,61 180,35 225,61 225,113 180,139 135,113" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-opacity="0.75"/>
-    <polygon points="180,139 225,165 210,213 155,213 135,165" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-opacity="0.6"/>
-    <!-- Aromatic inner circles / double bonds -->
-    <circle cx="90" cy="87" r="24" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity="0.55"/>
-    <circle cx="180" cy="87" r="24" fill="none" stroke="#2dd4bf" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity="0.65"/>
-    <!-- Substituent bonds -->
-    <line x1="45" y1="61" x2="10" y2="41" stroke="#38bdf8" stroke-width="1.6" stroke-opacity="0.55"/>
-    <line x1="225" y1="61" x2="265" y2="39" stroke="#2dd4bf" stroke-width="1.6" stroke-opacity="0.65"/>
-    <line x1="225" y1="113" x2="270" y2="128" stroke="#818cf8" stroke-width="1.6" stroke-opacity="0.55"/>
-    <!-- H-bond interaction dashed line -->
-    <line class="dash-flow" x1="10" y1="41" x2="-45" y2="95" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.65"/>
-    <!-- Atom nodes -->
-    <circle class="pulse-node" cx="90" cy="35" r="5" fill="#38bdf8"/>
-    <circle class="pulse-node-delay" cx="180" cy="35" r="5" fill="#2dd4bf"/>
-    <circle class="pulse-node" cx="225" cy="113" r="5" fill="#818cf8"/>
-    <circle cx="135" cy="61" r="4" fill="#e2e8f0" opacity="0.8"/>
-    <circle cx="135" cy="113" r="4" fill="#e2e8f0" opacity="0.8"/>
-    <circle cx="265" cy="39" r="5.5" fill="#f43f5e" opacity="0.85"/>
-    <circle cx="10" cy="41" r="5.5" fill="#38bdf8" opacity="0.85"/>
+    <!-- Animated Scanning Beam -->
+    <rect x="-180" y="0" width="180" height="320" fill="url(#neonCyanMag)" opacity="0.045">
+      <animate attributeName="x" from="-180" to="1220" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- CRT Scanline Texture -->
+    <rect width="1200" height="320" fill="url(#scanlines)"/>
+
+    <!-- Top Telemetry Bar -->
+    <rect x="0" y="0" width="1200" height="38" fill="#070917" fill-opacity="0.72"/>
+    <line x1="0" y1="38" x2="1200" y2="38" stroke="url(#neonCyanMag)" stroke-width="1.2" stroke-opacity="0.7"/>
+
+    <!-- Pulsing Live Dot -->
+    <circle cx="34" cy="19" r="4.5" fill="#00ff9f" filter="url(#glowCyan)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="23" class="hud-tag">SYS.ONLINE // BIO-CYBERPUNK LAB v2.6</text>
+    <text x="530" y="23" class="hud-dim">NODE: BARRANQUILLA_CO [10.96°N, 74.79°W]</text>
+    <text x="1166" y="23" text-anchor="end" class="hud-sub">ORCID :: 0000-0002-3772-7604</text>
+
+    <!-- Left Content Block -->
+    <g transform="translate(46, 76)">
+      <!-- Eyebrow Tag -->
+      <rect x="0" y="0" width="286" height="22" rx="3" fill="#ff007f" fill-opacity="0.14" stroke="#ff007f" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="12" y="15" class="hud-sub">NEURAL IN SILICO DRUG DISCOVERY</text>
+
+      <!-- Name with subtle cyberpunk chromatic offset -->
+      <text x="2.5" y="71" class="name-glitch-c">SANTIAGO BOLÍVAR ÁVILA</text>
+      <text x="-2" y="69" class="name-glitch-m">SANTIAGO BOLÍVAR ÁVILA</text>
+      <text x="0" y="70" class="name-main">SANTIAGO BOLÍVAR ÁVILA</text>
+
+      <!-- Ph.D. Neon Badge -->
+      <g transform="translate(572, 41)">
+        <polygon points="8,0 82,0 90,8 90,30 82,38 8,38 0,30 0,8" fill="#0c1126" stroke="#00f5ff" stroke-width="1.5" filter="url(#glowSoft)"/>
+        <text x="45" y="24" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-weight="800" font-size="16" fill="#00f5ff">Ph.D.</text>
+      </g>
+
+      <!-- Glowing Divider Bar -->
+      <rect x="0" y="88" width="420" height="2.5" fill="url(#neonCyanMag)" filter="url(#glowSoft)"/>
+      <rect x="428" y="88" width="26" height="2.5" fill="#facc15"/>
+      <rect x="462" y="88" width="10" height="2.5" fill="#00ff9f"/>
+
+      <!-- Role Subtitle -->
+      <text x="0" y="118" class="role-txt">Computational Chemist · AI-Assisted CADD · Open-Source Molecular Modeling</text>
+      <text x="0" y="140" class="hud-dim">BRIDGING NATURAL PRODUCTS SYNTHESIS &amp; REPRODUCIBLE 3D DOCKING / MD PIPELINES</text>
+
+      <!-- 4 Cyberpunk Skill Chips -->
+      <g transform="translate(0, 162)">
+        <g>
+          <polygon points="6,0 132,0 138,6 138,28 132,34 6,34 0,28 0,6" fill="#0a1628" stroke="#00f5ff" stroke-opacity="0.75" stroke-width="1.2"/>
+          <text x="69" y="21" text-anchor="middle" class="chip-txt" fill="#00f5ff">⚡ AI-QSAR / SAR</text>
+        </g>
+        <g transform="translate(150, 0)">
+          <polygon points="6,0 154,0 160,6 160,28 154,34 6,34 0,28 0,6" fill="#1b0a24" stroke="#ff007f" stroke-opacity="0.75" stroke-width="1.2"/>
+          <text x="80" y="21" text-anchor="middle" class="chip-txt" fill="#ff007f">🧬 3D DOCKING</text>
+        </g>
+        <g transform="translate(322, 0)">
+          <polygon points="6,0 144,0 150,6 150,28 144,34 6,34 0,28 0,6" fill="#130d2b" stroke="#9d4edd" stroke-opacity="0.85" stroke-width="1.2"/>
+          <text x="75" y="21" text-anchor="middle" class="chip-txt" fill="#c77dff">⚛ GROMACS MD</text>
+        </g>
+        <g transform="translate(484, 0)">
+          <polygon points="6,0 144,0 150,6 150,28 144,34 6,34 0,28 0,6" fill="#081f1c" stroke="#00ff9f" stroke-opacity="0.75" stroke-width="1.2"/>
+          <text x="75" y="21" text-anchor="middle" class="chip-txt" fill="#00ff9f">🌐 WEBGL 3D</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Right Holographic Bio-Cyberpunk Molecular Core -->
+    <g transform="translate(965, 178)">
+      <!-- Radial Ambient Glow -->
+      <circle cx="0" cy="0" r="128" fill="url(#coreGlow)"/>
+
+      <!-- Outer Rotating Dashed Radar Ring -->
+      <g>
+        <circle cx="0" cy="0" r="106" fill="none" stroke="#00f5ff" stroke-width="1.2" stroke-dasharray="14 8 4 8" stroke-opacity="0.55"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Counter-Rotating Magenta Arc Ring -->
+      <g>
+        <circle cx="0" cy="0" r="88" fill="none" stroke="#ff007f" stroke-width="1.8" stroke-dasharray="45 35 18 40" stroke-opacity="0.7" filter="url(#glowSoft)"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Inner Dotted Orbit -->
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#9d4edd" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.65"/>
+
+      <!-- Stylized Quinolone / Bicyclic Drug Scaffold (Neon Wireframe) -->
+      <g filter="url(#glowCyan)">
+        <!-- Left Hexagon (Benzene Ring) -->
+        <polygon points="-50,-16 -22,-32 6,-16 6,16 -22,32 -50,16" fill="#00f5ff" fill-opacity="0.07" stroke="#00f5ff" stroke-width="2.2"/>
+        <!-- Aromatic inner bonds -->
+        <line x1="-43" y1="-12" x2="-22" y2="-24" stroke="#00f5ff" stroke-width="1.3" stroke-opacity="0.8"/>
+        <line x1="-1" y1="-11" x2="-1" y2="11" stroke="#00f5ff" stroke-width="1.3" stroke-opacity="0.8"/>
+        <line x1="-43" y1="12" x2="-22" y2="24" stroke="#00f5ff" stroke-width="1.3" stroke-opacity="0.8"/>
+
+        <!-- Right Fused Ring (Pyridone/Heterocycle) -->
+        <polygon points="6,-16 34,-32 62,-16 62,16 34,32 6,16" fill="#ff007f" fill-opacity="0.08" stroke="#ff007f" stroke-width="2.2"/>
+        <!-- Carbonyl =O bond -->
+        <line x1="31" y1="-32" x2="31" y2="-54" stroke="#facc15" stroke-width="1.8"/>
+        <line x1="37" y1="-32" x2="37" y2="-54" stroke="#facc15" stroke-width="1.8"/>
+        <!-- Substituent chain -->
+        <line x1="62" y1="16" x2="84" y2="28" stroke="#00ff9f" stroke-width="2"/>
+        <line x1="-50" y1="-16" x2="-74" y2="-28" stroke="#9d4edd" stroke-width="2"/>
+
+        <!-- Glowing Atomic Nodes -->
+        <circle cx="-50" cy="-16" r="4" fill="#00f5ff"/>
+        <circle cx="-22" cy="-32" r="4" fill="#00f5ff"/>
+        <circle cx="6" cy="-16" r="4.5" fill="#ffffff"/>
+        <circle cx="6" cy="16" r="4.5" fill="#ffffff"/>
+        <circle cx="-22" cy="32" r="4" fill="#00f5ff"/>
+        <circle cx="-50" cy="16" r="4" fill="#00f5ff"/>
+        <circle cx="34" cy="-32" r="4.5" fill="#ff007f"/>
+        <circle cx="62" cy="-16" r="4" fill="#ff007f"/>
+        <circle cx="62" cy="16" r="4" fill="#ff007f"/>
+        <circle cx="34" cy="32" r="5" fill="#00f5ff"/>
+        <circle cx="34" cy="-58" r="5.5" fill="#facc15">
+          <animate attributeName="r" values="4.8;6.5;4.8" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="86" cy="29" r="4.5" fill="#00ff9f">
+          <animate attributeName="opacity" values="1;0.4;1" dur="1.9s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="-76" cy="-29" r="4.5" fill="#c77dff">
+          <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Orbiting Electron Particle -->
+      <g>
+        <circle cx="106" cy="0" r="3.8" fill="#facc15" filter="url(#glowCyan)"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Corner HUD Telemetry Mini-Readout -->
+      <text x="-152" y="-104" class="mol-lbl">DOCK_CORE :: ACTIVE</text>
+      <text x="-152" y="-88" class="mol-val">AUC 0.955 · ΔG -10.8</text>
+      <text x="136" y="116" text-anchor="end" class="mol-lbl">3D_LIGAND // LIVE</text>
+    </g>
+
+    <!-- Corner HUD Brackets -->
+    <g stroke="#00f5ff" stroke-width="2" fill="none" filter="url(#glowSoft)">
+      <path d="M 14,62 L 14,48 L 28,48"/>
+      <path d="M 1186,62 L 1186,48 L 1172,48"/>
+      <path d="M 14,292 L 14,306 L 28,306" stroke="#ff007f"/>
+      <path d="M 1186,292 L 1186,306 L 1172,306" stroke="#ff007f"/>
+    </g>
   </g>
 
-  <!-- Floating orbital wave -->
-  <g class="mol-float-2" opacity="0.35">
-    <path d="M 760 250 Q 900 190 1040 245 T 1180 215" fill="none" stroke="url(#accentGrad)" stroke-width="1.5"/>
-  </g>
-
-  <!-- Main Typography -->
-  <text x="56" y="74" class="kicker">COMPUTATIONAL CHEMISTRY &amp; IN SILICO DRUG DISCOVERY</text>
-  <text x="56" y="132" class="title">Santiago Bolívar Ávila, Ph.D.</text>
-  <text x="56" y="170" class="subtitle">Ph.D. in Chemical Sciences (UNR) · M.Sc. Pharmaceutical Sciences · Natural Products &amp; CADD</text>
-
-  <!-- Research Pillar Pills -->
-  <g transform="translate(56, 206)">
-    <rect x="0" y="0" width="166" height="32" rx="16" fill="#0f293d" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <text x="83" y="20" text-anchor="middle" class="pill-text">MOLECULAR DOCKING</text>
-
-    <rect x="180" y="0" width="142" height="32" rx="16" fill="#0f293d" stroke="#2dd4bf" stroke-opacity="0.45"/>
-    <text x="251" y="20" text-anchor="middle" class="pill-text">QSAR &amp; ADMET</text>
-
-    <rect x="336" y="0" width="186" height="32" rx="16" fill="#0f293d" stroke="#818cf8" stroke-opacity="0.45"/>
-    <text x="429" y="20" text-anchor="middle" class="pill-text">MOLECULAR DYNAMICS</text>
-
-    <rect x="536" y="0" width="174" height="32" rx="16" fill="#0f293d" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <text x="623" y="20" text-anchor="middle" class="pill-text">NATURAL PRODUCTS</text>
-  </g>
+  <!-- Outer Chamfered Neon Frame -->
+  <polygon points="22,1 1178,1 1199,22 1199,298 1178,319 22,319 1,298 1,22" fill="none" stroke="url(#neonCyanMag)" stroke-width="1.8"/>
 </svg>

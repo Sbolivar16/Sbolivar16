@@ -1,8 +1,8 @@
-name: Update Dynamic Profile & Contribution Snake
+name: Update Bio-Cyberpunk Profile HUD & Contribution Snake
 
 on:
   schedule:
-    - cron: "0 6 * * 1" # Every Monday at 06:00 UTC
+    - cron: "0 6 * * *" # Daily at 06:00 UTC (keeps PDB Target of the Day, Telemetry & Snake live)
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  update-metrics-and-orcid:
+  update-cyberpunk-hud:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,31 +27,31 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate live SVG stats & sync ORCID works
+      - name: Generate live Bio-Cyberpunk HUD SVGs, Repo Cards & sync ORCID works
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/generate_cards.py
 
-      - name: Commit updated profile metrics
+      - name: Commit updated Bio-Cyberpunk assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-card.svg README.md
+          git add assets/stats-card.svg assets/molecule-of-the-day.svg assets/repos README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update live GitHub metrics & ORCID publications"
+            git commit -m "chore: update live Bio-Cyberpunk HUD, PDB target & ORCID publications"
             git push
           fi
 
   generate-snake:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate GitHub contribution snake (light & dark)
+      - name: Generate Cyberpunk Neon GitHub contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=ff007f&color_dots=ebedf0,e9d5ff,c084fc,9333ea,00b4d8
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=ff007f&color_dots=121629,3b0764,7e22ce,c026d3,00f5ff
 
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

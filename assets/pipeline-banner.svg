@@ -1,79 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="100%" height="185" role="img" aria-label="In Silico Drug Discovery Computational Pipeline">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="100%" height="225" role="img" aria-label="Bio-Cyberpunk In Silico Drug Discovery Pipeline">
   <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0b1522"/>
-      <stop offset="50%" stop-color="#0f2233"/>
-      <stop offset="100%" stop-color="#0b1926"/>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060814"/>
+      <stop offset="50%" stop-color="#0e0824"/>
+      <stop offset="100%" stop-color="#071324"/>
     </linearGradient>
-    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#2dd4bf"/>
-      <stop offset="100%" stop-color="#818cf8"/>
+    <linearGradient id="lineNeon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff007f"/>
     </linearGradient>
+    <filter id="pGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
+
   <style>
-    .hdr { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #2dd4bf; letter-spacing: 1.8px; }
-    .num { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94a3b8; }
-    .stitle { font: 700 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f1f5f9; }
-    .ssub { font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94a3b8; }
-    .srepo { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #38bdf8; }
-    .flow { stroke-dasharray: 6 5; animation: pflow 10s linear infinite; }
-    @keyframes pflow { to { stroke-dashoffset: -110; } }
+    .hdr { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #00f5ff; letter-spacing: 2px; }
+    .hdr-r { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #ff007f; letter-spacing: 1.5px; }
+    .step-num { font: 800 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 1.4px; }
+    .step-title { font: 800 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8fafc; }
+    .step-sub { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94a3c8; }
+    .step-repo { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
   </style>
 
-  <rect width="1200" height="185" rx="14" fill="url(#pbg)" stroke="#1e3a5f" stroke-width="1"/>
-  <text x="32" y="30" class="hdr">END-TO-END IN SILICO DRUG DISCOVERY PIPELINE</text>
+  <!-- Outer Chamfered Frame -->
+  <polygon points="16,1 1184,1 1199,16 1199,209 1184,224 16,224 1,209 1,16" fill="url(#pbg)" stroke="url(#lineNeon)" stroke-width="1.4"/>
 
-  <!-- Connector line -->
-  <line x1="120" y1="96" x2="1080" y2="96" stroke="url(#flowLine)" stroke-width="2" class="flow" opacity="0.75"/>
+  <!-- Top Strip -->
+  <text x="28" y="28" class="hdr">⚡ END-TO-END COMPUTATIONAL DRUG DISCOVERY PIPELINE</text>
+  <text x="1172" y="28" text-anchor="end" class="hdr-r">5 STAGES · 100% OPEN-SOURCE &amp; REPRODUCIBLE</text>
+  <line x1="28" y1="38" x2="1172" y2="38" stroke="#9d4edd" stroke-opacity="0.35" stroke-width="1"/>
 
-  <!-- Stage 1 -->
-  <g transform="translate(28, 50)">
-    <rect width="206" height="112" rx="12" fill="#0f2438" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <text x="16" y="24" class="num">01 · CURATION</text>
-    <text x="16" y="48" class="stitle">Chemical Space</text>
-    <text x="16" y="68" class="ssub">Descriptors, standardization</text>
-    <text x="16" y="83" class="ssub">&amp; chemical library profiling</text>
-    <text x="16" y="101" class="srepo">-cheminformatics</text>
+  <!-- Connecting Energy Conduit Behind Cards -->
+  <line x1="140" y1="126" x2="1060" y2="126" stroke="url(#lineNeon)" stroke-width="2.5" stroke-opacity="0.45"/>
+
+  <!-- Animated Data Pulses Traveling Along Pipeline -->
+  <circle cy="126" r="4.5" fill="#00f5ff" filter="url(#pGlow)">
+    <animate attributeName="cx" from="140" to="1060" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="126" r="4.5" fill="#ff007f" filter="url(#pGlow)">
+    <animate attributeName="cx" from="140" to="1060" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 1: Target Discovery -->
+  <g transform="translate(28, 56)">
+    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#0a1224" stroke="#00f5ff" stroke-width="1.4"/>
+    <rect x="0" y="10" width="3" height="32" fill="#00f5ff" filter="url(#pGlow)"/>
+    <text x="16" y="28" class="step-num" fill="#00f5ff">STAGE 01 // TARGET</text>
+    <text x="16" y="54" class="step-title">Target &amp; PDB Prep</text>
+    <text x="16" y="76" class="step-sub">OpenTargets · UniProt</text>
+    <text x="16" y="93" class="step-sub">MolProbity · PROPKA3</text>
+    <rect x="14" y="108" width="184" height="22" rx="4" fill="#00f5ff" fill-opacity="0.12" stroke="#00f5ff" stroke-opacity="0.45"/>
+    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#00f5ff">TargetScout-PDB</text>
   </g>
 
-  <!-- Stage 2 -->
-  <g transform="translate(262, 50)">
-    <rect width="206" height="112" rx="12" fill="#0f2438" stroke="#2dd4bf" stroke-opacity="0.45"/>
-    <text x="16" y="24" class="num">02 · ML SCREENING</text>
-    <text x="16" y="48" class="stitle">QSAR &amp; ADMET</text>
-    <text x="16" y="68" class="ssub">ChEMBL, SHAP SAR, Williams</text>
-    <text x="16" y="83" class="ssub">domain &amp; analog design</text>
-    <text x="16" y="101" class="srepo">QSAR_Tools</text>
+  <!-- Stage 2: AI-QSAR & Design -->
+  <g transform="translate(261, 56)">
+    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#130b26" stroke="#9d4edd" stroke-width="1.4"/>
+    <rect x="0" y="10" width="3" height="32" fill="#9d4edd" filter="url(#pGlow)"/>
+    <text x="16" y="28" class="step-num" fill="#c77dff">STAGE 02 // AI-QSAR</text>
+    <text x="16" y="54" class="step-title">Screening &amp; Design</text>
+    <text x="16" y="76" class="step-sub">45 Cancer Lines · SHAP</text>
+    <text x="16" y="93" class="step-sub">ADMET · De Novo SAR</text>
+    <rect x="14" y="108" width="184" height="22" rx="4" fill="#9d4edd" fill-opacity="0.16" stroke="#9d4edd" stroke-opacity="0.55"/>
+    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#d8b4fe">OncoScout · KhemSAR</text>
   </g>
 
-  <!-- Stage 3 -->
-  <g transform="translate(496, 50)">
-    <rect width="206" height="112" rx="12" fill="#0f2438" stroke="#38bdf8" stroke-opacity="0.55"/>
-    <text x="16" y="24" class="num">03 · POSE PREDICTION</text>
-    <text x="16" y="48" class="stitle">Molecular Docking</text>
-    <text x="16" y="68" class="ssub">Vina, GNINA CNN, PandaDock,</text>
-    <text x="16" y="83" class="ssub">UniGBSA &amp; pharmacophores</text>
-    <text x="16" y="101" class="srepo">MolecularDocking ★ 32</text>
+  <!-- Stage 3: 3D Docking -->
+  <g transform="translate(494, 56)">
+    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#1d091f" stroke="#ff007f" stroke-width="1.6"/>
+    <rect x="0" y="10" width="3" height="32" fill="#ff007f" filter="url(#pGlow)"/>
+    <text x="16" y="28" class="step-num" fill="#ff007f">STAGE 03 // DOCKING</text>
+    <text x="16" y="54" class="step-title">Multi-Engine 3D</text>
+    <text x="16" y="76" class="step-sub">Vina · GNINA · PandaDock</text>
+    <text x="16" y="93" class="step-sub">PPI · ROC/BEDROC · 3D</text>
+    <rect x="14" y="108" width="184" height="22" rx="4" fill="#ff007f" fill-opacity="0.15" stroke="#ff007f" stroke-opacity="0.55"/>
+    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#ff4da6">ProtNexus · BioDock3D</text>
   </g>
 
-  <!-- Stage 4 -->
-  <g transform="translate(730, 50)">
-    <rect width="206" height="112" rx="12" fill="#0f2438" stroke="#818cf8" stroke-opacity="0.55"/>
-    <text x="16" y="24" class="num">04 · SYSTEM PREP</text>
-    <text x="16" y="48" class="stitle">MD Setup &amp; HPC</text>
-    <text x="16" y="68" class="ssub">PDBFixer, PROPKA, ACPYPE,</text>
-    <text x="16" y="83" class="ssub">AMBER99SB-ILDN &amp; SLURM</text>
-    <text x="16" y="101" class="srepo">MD-Prep-Studio · DOI</text>
+  <!-- Stage 4: MD Simulation -->
+  <g transform="translate(727, 56)">
+    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#081a24" stroke="#facc15" stroke-width="1.4"/>
+    <rect x="0" y="10" width="3" height="32" fill="#facc15" filter="url(#pGlow)"/>
+    <text x="16" y="28" class="step-num" fill="#facc15">STAGE 04 // DYNAMICS</text>
+    <text x="16" y="54" class="step-title">GROMACS MD Prep</text>
+    <text x="16" y="76" class="step-sub">PDBFixer · ACPYPE</text>
+    <text x="16" y="93" class="step-sub">RMSD · RMSF · SLURM</text>
+    <rect x="14" y="108" width="184" height="22" rx="4" fill="#facc15" fill-opacity="0.12" stroke="#facc15" stroke-opacity="0.48"/>
+    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#fde047">MD-Prep · Gromacs</text>
   </g>
 
-  <!-- Stage 5 -->
-  <g transform="translate(964, 50)">
-    <rect width="208" height="112" rx="12" fill="#0f2438" stroke="#2dd4bf" stroke-opacity="0.45"/>
-    <text x="16" y="24" class="num">05 · TRAJECTORIES</text>
-    <text x="16" y="48" class="stitle">GROMACS &amp; MM/PBSA</text>
-    <text x="16" y="68" class="ssub">RMSD, RMSF, Rg, SASA,</text>
-    <text x="16" y="83" class="ssub">H-bonds &amp; free energy</text>
-    <text x="16" y="101" class="srepo">Gromacs-Tools ★ 10</text>
+  <!-- Stage 5: Free Energy & Reports -->
+  <g transform="translate(960, 56)">
+    <polygon points="10,0 202,0 212,10 212,134 202,144 10,144 0,134 0,10" fill="#071d1a" stroke="#00ff9f" stroke-width="1.4"/>
+    <rect x="0" y="10" width="3" height="32" fill="#00ff9f" filter="url(#pGlow)"/>
+    <text x="16" y="28" class="step-num" fill="#00ff9f">STAGE 05 // ENERGY</text>
+    <text x="16" y="54" class="step-title">MM/PBSA &amp; Figures</text>
+    <text x="16" y="76" class="step-sub">g_MMPBSA · UniGBSA</text>
+    <text x="16" y="93" class="step-sub">2D/3D Pose Reports</text>
+    <rect x="14" y="108" width="184" height="22" rx="4" fill="#00ff9f" fill-opacity="0.12" stroke="#00ff9f" stroke-opacity="0.48"/>
+    <text x="106" y="123" text-anchor="middle" class="step-repo" fill="#00ff9f">BindView · MMPBSA</text>
   </g>
 </svg>

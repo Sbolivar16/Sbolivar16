@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 162" width="100%" height="162" role="img" aria-label="ProtNexus-AI Cyberpunk Module Card">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070813"/>
+      <stop offset="100%" stop-color="#081426"/>
+    </linearGradient>
+    <filter id="cg" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Chamfered Card Frame -->
+  <polygon points="14,1 571,1 584,14 584,148 571,161 14,161 1,148 1,14" fill="url(#cbg)" stroke="#00f5ff" stroke-opacity="0.72" stroke-width="1.4"/>
+  <!-- Left Neon Energy Strip -->
+  <rect x="1" y="20" width="4" height="50" fill="#00f5ff" filter="url(#cg)"/>
+
+  <!-- Top Tag & Live Stats -->
+  <rect x="20" y="16" width="184" height="20" rx="3" fill="#00f5ff" fill-opacity="0.13" stroke="#00f5ff" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="30" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="10" fill="#00f5ff" letter-spacing="1.2">AI-STUDIO // PPI &amp; 3D</text>
+
+  <text x="562" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="11.5" fill="#facc15">★ 0   <tspan fill="#cbd5f5">⑂ 0</tspan></text>
+
+  <!-- Repo Title -->
+  <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="21" fill="#f8fafc">ProtNexus-AI</text>
+
+  <!-- Description (2 lines) -->
+  <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12.5" fill="#b4c0dc">Cytoscape-style Protein-Protein Interaction (PIP/PPI) &amp; 3D</text>
+  <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12.5" fill="#b4c0dc">Structural Docking Studio with a Real-Time AI Tutor (macOS,…</text>
+
+  <!-- Bottom Meta Bar -->
+  <line x1="20" y1="122" x2="565" y2="122" stroke="#00f5ff" stroke-opacity="0.22" stroke-width="1"/>
+  <circle cx="27" cy="141" r="4.5" fill="#00f5ff"/>
+  <text x="39" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="11" fill="#cbd5f5">Python</text>
+  <text x="210" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="10.5" fill="#7c89ad">UPD :: 2026-12</text>
+
+  <!-- CTA Pill -->
+  <polygon points="444,129 557,129 565,137 565,151 444,151" fill="#00f5ff" fill-opacity="0.16" stroke="#00f5ff" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="504" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="800" font-size="10.5" fill="#00f5ff" letter-spacing="0.9">OPEN STUDIO ▸</text>
+</svg>

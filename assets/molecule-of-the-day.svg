@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="100%" height="205" role="img" aria-label="Daily PDB Target and Bio-Cyberpunk Lab Telemetry">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="100%" height="205" role="img" aria-label="S.H.I.E.L.D. Daily PDB Target and J.A.R.V.I.S. Bio-Intel Radar">
   <defs>
     <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070815"/>
-      <stop offset="50%" stop-color="#110726"/>
-      <stop offset="100%" stop-color="#071526"/>
+      <stop offset="0%" stop-color="#020714"/>
+      <stop offset="50%" stop-color="#071730"/>
+      <stop offset="100%" stop-color="#051024"/>
     </linearGradient>
     <linearGradient id="mbdr" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00ff9f"/>
-      <stop offset="50%" stop-color="#00f5ff"/>
-      <stop offset="100%" stop-color="#ff007f"/>
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ef4444"/>
     </linearGradient>
     <filter id="mglow" x="-25%" y="-25%" width="150%" height="150%">
       <feGaussianBlur stdDeviation="2.4" result="b"/>
@@ -18,61 +18,57 @@
   <style>
     .tag { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 1.7px; }
     .title { font: 800 16.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #f8fafc; }
-    .sub { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #cbd5f5; }
-    .mono { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94a3c8; }
-    .pdb-big { font: 800 26px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #00ff9f; letter-spacing: 2px; }
+    .sub { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #dbeafe; }
+    .mono { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #93c5fd; }
+    .pdb-big { font: 800 26px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #e0faff; letter-spacing: 2px; }
   </style>
 
   <polygon points="16,1 1184,1 1199,16 1199,189 1184,204 16,204 1,189 1,16" fill="url(#mbg)" stroke="url(#mbdr)" stroke-width="1.4"/>
 
-  <!-- Left Panel: Daily RCSB PDB Target Spotlight -->
+  <!-- Left Panel: Daily RCSB PDB Target Scanner -->
   <g transform="translate(24, 20)">
-    <polygon points="10,0 562,0 572,10 572,155 562,165 10,165 0,155 0,10" fill="#07131e" stroke="#00ff9f" stroke-opacity="0.45" stroke-width="1.2"/>
-    <text x="18" y="24" class="tag" fill="#00ff9f">🧬 PDB TARGET OF THE DAY // AUTO-ROTATES DAILY</text>
+    <polygon points="10,0 562,0 572,10 572,155 562,165 10,165 0,155 0,10" fill="#051226" stroke="#00e5ff" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="18" y="24" class="tag" fill="#00e5ff">🧬 S.H.I.E.L.D. BIO-INTEL // PDB TARGET OF THE DAY</text>
 
-    <!-- Stylized Animated PDB Hexagon Badge -->
     <g transform="translate(18, 42)">
-      <polygon points="12,0 102,0 114,12 114,88 102,100 12,100 0,88 0,12" fill="#041c1a" stroke="#00ff9f" stroke-width="1.5" filter="url(#mglow)"/>
-      <text x="57" y="40" text-anchor="middle" class="tag" fill="#00f5ff">RCSB PDB</text>
-      <text x="57" y="72" text-anchor="middle" class="pdb-big">6LU7</text>
-      <text x="57" y="90" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#facc15" font-weight="700">2.16 Å</text>
+      <polygon points="12,0 102,0 114,12 114,88 102,100 12,100 0,88 0,12" fill="#041930" stroke="#00e5ff" stroke-width="1.5" filter="url(#mglow)"/>
+      <text x="57" y="38" text-anchor="middle" class="tag" fill="#fbbf24">RCSB PDB</text>
+      <text x="57" y="70" text-anchor="middle" class="pdb-big">6LU7</text>
+      <text x="57" y="90" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#fbbf24" font-weight="700">2.16 Å</text>
     </g>
 
-    <!-- Target Details -->
     <g transform="translate(150, 44)">
-      <text x="0" y="14" class="tag" fill="#ff4da6">ANTIVIRAL · CYSTEINE PROTEASE</text>
+      <text x="0" y="14" class="tag" fill="#fbbf24">ANTIVIRAL · CYSTEINE PROTEASE</text>
       <text x="0" y="38" class="title">SARS-CoV-2 Main Protease (Mpro / 3CLpro)</text>
-      <text x="0" y="61" class="mono">LIGAND: <tspan fill="#00f5ff">N3 Peptidomimetic Inhibitor</tspan></text>
+      <text x="0" y="61" class="mono">LIGAND: <tspan fill="#00e5ff">N3 Peptidomimetic Inhibitor</tspan></text>
       <text x="0" y="84" class="sub">Classic covalent &amp; non-covalent virtual screening benchmark.</text>
-      <rect x="0" y="96" width="175" height="19" rx="3" fill="#00ff9f" fill-opacity="0.12" stroke="#00ff9f" stroke-opacity="0.4"/>
-      <text x="87" y="109" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#00ff9f">RCSB.ORG/STRUCTURE/6LU7</text>
+      <rect x="0" y="96" width="178" height="19" rx="3" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.45"/>
+      <text x="89" y="109" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#e0faff">RCSB.ORG/STRUCTURE/6LU7</text>
     </g>
   </g>
 
-  <!-- Right Panel: Lab Telemetry & Curiosity Signal -->
+  <!-- Right Panel: J.A.R.V.I.S. Live Radar & Curiosity Intel -->
   <g transform="translate(614, 20)">
-    <polygon points="10,0 552,0 562,10 562,155 552,165 10,165 0,155 0,10" fill="#120921" stroke="#ff007f" stroke-opacity="0.45" stroke-width="1.2"/>
-    <circle cx="24" cy="20" r="4" fill="#ff007f" filter="url(#mglow)">
+    <polygon points="10,0 552,0 562,10 562,155 552,165 10,165 0,155 0,10" fill="#091124" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="24" cy="20" r="4" fill="#ef4444" filter="url(#mglow)">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="36" y="24" class="tag" fill="#ff007f">🛰️ LAB LIVE RADAR &amp; DAILY CHEMINFORMATICS FACT</text>
+    <text x="36" y="24" class="tag" fill="#fbbf24">🛰️ J.A.R.V.I.S. LIVE RADAR &amp; DAILY CHEMINFORMATICS INTEL</text>
 
-    <!-- Two Live Mini-Badges -->
     <g transform="translate(18, 40)">
-      <rect x="0" y="0" width="256" height="44" rx="6" fill="#091224" stroke="#00f5ff" stroke-opacity="0.45"/>
-      <text x="12" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#00f5ff">LATEST PUSHED MODULE</text>
-      <text x="12" y="34" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="800" fill="#f8fafc">ProtNexus-AI <tspan fill="#7c89ad" font-size="10">(2026-12-16)</tspan></text>
+      <rect x="0" y="0" width="256" height="44" rx="5" fill="#06162d" stroke="#00e5ff" stroke-opacity="0.5"/>
+      <text x="12" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#00e5ff">LATEST DEPLOYED PROTOCOL</text>
+      <text x="12" y="34" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="800" fill="#f8fafc">ProtNexus-AI <tspan fill="#7dd3fc" font-size="10">(2026-12-16)</tspan></text>
     </g>
     <g transform="translate(288, 40)">
-      <rect x="0" y="0" width="256" height="44" rx="6" fill="#181408" stroke="#facc15" stroke-opacity="0.45"/>
-      <text x="12" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#facc15">MOST STARRED FLAGSHIP</text>
-      <text x="12" y="34" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="800" fill="#f8fafc">MolecularDocking <tspan fill="#facc15">★ 32</tspan></text>
+      <rect x="0" y="0" width="256" height="44" rx="5" fill="#1a1106" stroke="#fbbf24" stroke-opacity="0.55"/>
+      <text x="12" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#fbbf24">FLAGSHIP MARK PROTOCOL</text>
+      <text x="12" y="34" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="800" fill="#f8fafc">MolecularDocking <tspan fill="#fbbf24">★ 32</tspan></text>
     </g>
 
-    <!-- Daily Science Fact Box -->
     <g transform="translate(18, 96)">
-      <rect x="0" y="0" width="526" height="54" rx="6" fill="#090a17" stroke="#9d4edd" stroke-opacity="0.5"/>
-      <text x="14" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#c77dff">⚡ DID YOU KNOW? // SIGNAL #41</text>
+      <rect x="0" y="0" width="526" height="54" rx="5" fill="#040b1a" stroke="#ef4444" stroke-opacity="0.45"/>
+      <text x="14" y="17" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#fca5a5">⚡ DID YOU KNOW? // BRIEFING #41</text>
       <text x="14" y="33" class="sub" font-size="11.5">Water molecules inside binding pockets can flip ligand entropy</text>
       <text x="14" y="47" class="sub" font-size="11.5">&amp; enthalpy — never ignore H2O.</text>
     </g>

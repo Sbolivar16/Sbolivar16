@@ -1,8 +1,8 @@
-name: Update Bio-Cyberpunk Profile HUD & Contribution Snake
+name: Update Avengers J.A.R.V.I.S. Profile HUD & Arc Reactor Snake
 
 on:
   schedule:
-    - cron: "0 6 * * *" # Daily at 06:00 UTC (keeps PDB Target of the Day, Telemetry & Snake live)
+    - cron: "0 6 * * *" # Daily at 06:00 UTC (keeps PDB Target, J.A.R.V.I.S. Telemetry & Snake live)
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  update-cyberpunk-hud:
+  update-stark-hud:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,31 +27,31 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate live Bio-Cyberpunk HUD SVGs, Repo Cards & sync ORCID works
+      - name: Generate live J.A.R.V.I.S. HUD SVGs, MARK Protocol Cards & sync ORCID works
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/generate_cards.py
 
-      - name: Commit updated Bio-Cyberpunk assets
+      - name: Commit updated Stark Biotech assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/stats-card.svg assets/molecule-of-the-day.svg assets/repos README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update live Bio-Cyberpunk HUD, PDB target & ORCID publications"
+            git commit -m "chore: update live J.A.R.V.I.S. HUD, PDB target & ORCID publications"
             git push
           fi
 
   generate-snake:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate Cyberpunk Neon GitHub contribution snake
+      - name: Generate Avengers Arc Reactor GitHub contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=ff007f&color_dots=ebedf0,e9d5ff,c084fc,9333ea,00b4d8
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=ff007f&color_dots=121629,3b0764,7e22ce,c026d3,00f5ff
+            dist/github-contribution-grid-snake.svg?color_snake=0284c7&color_dots=ebedf0,bae6fd,38bdf8,0284c7,f59e0b
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=00e5ff&color_dots=0b1324,0c2d57,0284c7,00e5ff,fbbf24
 
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

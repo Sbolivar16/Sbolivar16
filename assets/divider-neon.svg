@@ -1,27 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 22" width="100%" height="22" role="presentation">
   <defs>
-    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#00f5ff" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#9d4edd" stop-opacity="1"/>
-      <stop offset="80%" stop-color="#ff007f" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#ff007f" stop-opacity="0"/>
+    <linearGradient id="divArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00e5ff" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#ef4444" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
     </linearGradient>
-    <filter id="divGlow" x="-20%" y="-80%" width="140%" height="260%">
+    <filter id="arcDivGlow" x="-20%" y="-80%" width="140%" height="260%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <line x1="20" y1="11" x2="1180" y2="11" stroke="url(#divLine)" stroke-width="1.8"/>
-  <!-- Pulsing Energy Packet -->
-  <rect y="9" width="76" height="4" rx="2" fill="#00f5ff" filter="url(#divGlow)">
-    <animate attributeName="x" from="40" to="1084" dur="4.2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;0.95;0.95;0" dur="4.2s" repeatCount="indefinite"/>
+  <line x1="20" y1="11" x2="1180" y2="11" stroke="url(#divArc)" stroke-width="1.8"/>
+  <rect y="9" width="84" height="4" rx="2" fill="#e0faff" filter="url(#arcDivGlow)">
+    <animate attributeName="x" from="40" to="1076" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0" dur="4s" repeatCount="indefinite"/>
   </rect>
-  <!-- Center Diamond Core -->
-  <polygon points="600,3 610,11 600,19 590,11" fill="#070812" stroke="#00f5ff" stroke-width="1.6" filter="url(#divGlow)"/>
-  <circle cx="600" cy="11" r="2.6" fill="#ff007f"/>
+  <!-- Center Arc Reactor Mini Core -->
+  <polygon points="600,2 610,11 600,20 590,11" fill="#030917" stroke="#00e5ff" stroke-width="1.6" filter="url(#arcDivGlow)"/>
+  <circle cx="600" cy="11" r="2.8" fill="#fbbf24"/>
 </svg>

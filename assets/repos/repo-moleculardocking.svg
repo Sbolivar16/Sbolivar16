@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 162" width="100%" height="162" role="img" aria-label="MolecularDocking Cyberpunk Module Card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 162" width="100%" height="162" role="img" aria-label="MolecularDocking Stark Protocol Card">
   <defs>
     <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070813"/>
-      <stop offset="100%" stop-color="#181508"/>
+      <stop offset="0%" stop-color="#030816"/>
+      <stop offset="100%" stop-color="#1c090e"/>
     </linearGradient>
     <filter id="cg" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="2.2" result="b"/>
@@ -10,31 +10,24 @@
     </filter>
   </defs>
 
-  <!-- Chamfered Card Frame -->
-  <polygon points="14,1 571,1 584,14 584,148 571,161 14,161 1,148 1,14" fill="url(#cbg)" stroke="#facc15" stroke-opacity="0.72" stroke-width="1.4"/>
-  <!-- Left Neon Energy Strip -->
-  <rect x="1" y="20" width="4" height="50" fill="#facc15" filter="url(#cg)"/>
+  <polygon points="14,1 571,1 584,14 584,148 571,161 14,161 1,148 1,14" fill="url(#cbg)" stroke="#ef4444" stroke-opacity="0.75" stroke-width="1.4"/>
+  <rect x="1" y="20" width="4.5" height="50" fill="#fbbf24" filter="url(#cg)"/>
 
-  <!-- Top Tag & Live Stats -->
-  <rect x="20" y="16" width="184" height="20" rx="3" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="30" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="10" fill="#facc15" letter-spacing="1.2">FLAGSHIP // VINA + GNINA</text>
+  <polygon points="20,16 206,16 214,24 214,36 20,36" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-opacity="0.58" stroke-width="1"/>
+  <text x="30" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="10" fill="#ef4444" letter-spacing="1.1">MARK-III // FLAGSHIP</text>
 
-  <text x="562" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="11.5" fill="#facc15">★ 32   <tspan fill="#cbd5f5">⑂ 8</tspan></text>
+  <text x="562" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="11.5" fill="#fbbf24">★ 32   <tspan fill="#bae6fd">⑂ 8</tspan></text>
 
-  <!-- Repo Title -->
   <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="21" fill="#f8fafc">MolecularDocking</text>
 
-  <!-- Description (2 lines) -->
-  <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12.5" fill="#b4c0dc">Curated Google Colab &amp; Python workflows for molecular docking</text>
-  <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12.5" fill="#b4c0dc">(AutoDock Vina, GNINA, PandaDock), post-docking MM/GBSA…</text>
+  <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12.5" fill="#bae6fd">Curated Google Colab &amp; Python workflows for molecular docking</text>
+  <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="12.5" fill="#bae6fd">(AutoDock Vina, GNINA, PandaDock), post-docking MM/GBSA…</text>
 
-  <!-- Bottom Meta Bar -->
-  <line x1="20" y1="122" x2="565" y2="122" stroke="#facc15" stroke-opacity="0.22" stroke-width="1"/>
-  <circle cx="27" cy="141" r="4.5" fill="#ff007f"/>
-  <text x="39" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="11" fill="#cbd5f5">Jupyter Notebook</text>
-  <text x="210" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="10.5" fill="#7c89ad">UPD :: 2026-11</text>
+  <line x1="20" y1="122" x2="565" y2="122" stroke="#ef4444" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="27" cy="141" r="4.5" fill="#fbbf24"/>
+  <text x="39" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="11" fill="#e0faff">Jupyter Notebook</text>
+  <text x="210" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="10.5" fill="#7dd3fc">SYNC :: 2026-11</text>
 
-  <!-- CTA Pill -->
-  <polygon points="444,129 557,129 565,137 565,151 444,151" fill="#facc15" fill-opacity="0.16" stroke="#facc15" stroke-opacity="0.7" stroke-width="1"/>
-  <text x="504" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="800" font-size="10.5" fill="#facc15" letter-spacing="0.9">RUN WORKFLOW ▸</text>
+  <polygon points="424,129 557,129 565,137 565,151 424,151" fill="#fbbf24" fill-opacity="0.18" stroke="#ef4444" stroke-opacity="0.8" stroke-width="1"/>
+  <text x="494" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="800" font-size="10.2" fill="#ef4444" letter-spacing="0.8">RUN WORKFLOW ▸</text>
 </svg>

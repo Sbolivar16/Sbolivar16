@@ -2,7 +2,7 @@
   <rect x="0.75" y="0.75" width="583.5" height="148.5" rx="10" fill="#0d1117" stroke="#262c36" stroke-width="1.2"/>
 
   <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="600" font-size="10.5" fill="#58a6ff" letter-spacing="0.8">GROMACS MD Setup · Zenodo DOI</text>
-  <text x="562" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="500" font-size="11.5" fill="#8b949e">★ 4   ⑂ 2</text>
+  <text x="562" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="500" font-size="11.5" fill="#8b949e">★ 5   ⑂ 2</text>
 
   <text x="22" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-weight="700" font-size="19.5" fill="#f0f6fc">MD-Prep-Studio</text>
 

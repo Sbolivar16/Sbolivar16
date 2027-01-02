@@ -5,13 +5,13 @@
   <g transform="translate(28, 22)">
     <rect x="0" y="0" width="96" height="88" rx="8" fill="#131922" stroke="#30363d"/>
     <text x="48" y="26" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#8b949e">RCSB PDB</text>
-    <text x="48" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700" fill="#58a6ff">1HCK</text>
-    <text x="48" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c9d1d9">1.90 Å</text>
+    <text x="48" y="55" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700" fill="#58a6ff">3ERK</text>
+    <text x="48" y="75" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c9d1d9">2.10 Å</text>
 
     <g transform="translate(116, 10)">
-      <text x="0" y="8" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600" fill="#8b949e" letter-spacing="1.4">DAILY STRUCTURE SPOTLIGHT · CELL CYCLE · SER/THR KINASE</text>
-      <text x="0" y="34" font-family="-apple-system, Inter, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">Human Cyclin-Dependent Kinase 2 (CDK2)</text>
-      <text x="0" y="58" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#8b949e">Ligand: <tspan fill="#c9d1d9">ATP-Competitive Scaffolds</tspan></text>
+      <text x="0" y="8" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600" fill="#8b949e" letter-spacing="1.4">DAILY STRUCTURE SPOTLIGHT · SIGNALING · CANCER THERAPEUTICS</text>
+      <text x="0" y="34" font-family="-apple-system, Inter, sans-serif" font-size="17" font-weight="700" fill="#f0f6fc">MAP Kinase ERK2 Structural Complex</text>
+      <text x="0" y="58" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#8b949e">Ligand: <tspan fill="#c9d1d9">Allosteric &amp; ATP-Site Modulators</tspan></text>
     </g>
   </g>
 
